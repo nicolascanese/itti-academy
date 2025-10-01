@@ -1,0 +1,1 @@
+"""Paquete entities de domain."""

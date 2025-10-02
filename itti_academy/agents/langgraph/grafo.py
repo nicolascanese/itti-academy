@@ -14,6 +14,8 @@ from itti_academy.agents.nodos.memoria.nodo_memoria import NodoMemory
 # from itti_academy.agents.nodos.demo.nodo_demo import NodoDemo
 from itti_academy.agents.nodos.router.nodo_router import NodoRouter
 from itti_academy.agents.nodos.sub_router.nodo_sub_router import NodoSubRouter
+from itti_academy.agents.nodos.entrevistador.nodo_entrevistador import NodoEntrevistador
+from itti_academy.agents.nodos.analista.nodo_analista import NodoAnalista
 from itti_academy.infrastructure.adapters.llm_model import LLMProvider
 from itti_academy.infrastructure.config.settings import LLM_API_KEY, LLM_PROVIDER, MODEL_NAME
 
@@ -30,6 +32,8 @@ def get_grafo() -> Any:
     fallback_answer = NodoFallbackAnswer(llm_provider.get_llm(temperature=1))
     memory = NodoMemory(llm_provider.get_llm(temperature=0.3))
     sub_router = NodoSubRouter(llm_provider.get_llm(temperature=0))
+    nodo_entrevistador = NodoEntrevistador(llm_provider.get_llm(temperature=0))
+    nodo_analista = NodoAnalista()
     # demo = NodoDemo(llm_provider.get_llm(temperature=0.3))
     # creacion_cuenta = NodoCreacionCuenta(llm_provider.get_llm(temperature=0))
     # Usar UserState (TypedDict) como tipo de estado para StateGraph, forzando el tipado si es necesario
@@ -42,8 +46,12 @@ def get_grafo() -> Any:
     builder.add_node("finish", RunnableLambda(nodo_finish.run))
     builder.add_node("memory", RunnableLambda(memory.run))
     builder.add_node("aperturar_rescatar_cb", RunnableLambda(sub_router.run))
+    builder.add_node("entrevistador", RunnableLambda(nodo_entrevistador.run))
+    builder.add_node("analista", RunnableLambda(nodo_analista.run))
     builder.add_edge("welcome", END)
     builder.add_edge("fallback_answer", END)
+    builder.add_edge("entrevistador", END)
+    builder.add_edge("analista", END)
     builder.add_edge("finish", "memory")
     builder.add_edge("memory", END)
     builder.add_conditional_edges(
@@ -60,6 +68,8 @@ def get_grafo() -> Any:
             "welcome": "welcome",
             "fallback_answer": "fallback_answer",
             "finish": "finish",
+            "entrevistador": "entrevistador",
+            "analista": "analista",
         },
     )
     return builder.compile()

@@ -1,0 +1,191 @@
+{
+  "id_user": "tester",
+  "session_id": "conv-cli",
+  "created_at": "2025-10-02T01:07:43.086011",
+  "total_questions": 20,
+  "answered_questions": 20,
+  "conversation_history": [
+    {
+      "question_id": "Q01",
+      "question": "Cuando te encontrás con un acertijo o un problema lógico complejo, ¿disfrutás pasár horas tratando de resolverlo?",
+      "user_answer": "Me encanta resolver los problemas logicos"
+    },
+    {
+      "question_id": "Q02",
+      "question": "¿Sos de los que desarma un aparato viejo solo para ver cómo funciona por dentro, o preferís que ya funcione?",
+      "user_answer": "SI soy los que desarma un aparto viejo"
+    },
+    {
+      "question_id": "Q03",
+      "question": "Si te toca explicar algo que te apasiona a un amigo, ¿qué tan fácil o difícil es que te entiendan?",
+      "user_answer": "es muy facil"
+    },
+    {
+      "question_id": "Q04",
+      "question": "¿Te fascina entender la arquitectura invisible de, por ejemplo, Internet o cómo funcionan los servidores en la nube, o te parece muy aburrido?",
+      "user_answer": "si aburrido"
+    },
+    {
+      "question_id": "Q05",
+      "question": "Cuando no te sale algo a la primera ¿Dejás de intentar o te ponés metódico para encontrar ese pequeño error que otros pasan por alto? Contame un ejemplo.",
+      "user_answer": "siempre busco intentar mas"
+    },
+    {
+      "question_id": "Q06",
+      "question": "¡Dale! Contame, ¿cuál es la última app o web que te sorprendió? ¿Qué tiene de especial? ¿Su diseño o cómo soluciona un problema?",
+      "user_answer": "me sorprendio tinder"
+    },
+    {
+      "question_id": "Q07",
+      "question": "Si te dieran un recurso para resolver un problema cotidiano en Paraguay (tráfico, salud, educación) con tecnología, ¿qué solución le propondrías a la gente?",
+      "user_answer": "salud me gustaria resolver"
+    },
+    {
+      "question_id": "Q08",
+      "question": "En lo digital, ¿te atrae más cómo se ve algo o entender cómo funciona por dentro?",
+      "user_answer": "por dentro"
+    },
+    {
+      "question_id": "Q09",
+      "question": "Si jugás, ¿sos de los que solo juegan, o de los que piensan: 'Yo podría diseñar un nivel mejor' o 'Esta mecánica de juego es genial'?",
+      "user_answer": "si eso segundo que decis"
+    },
+    {
+      "question_id": "Q10",
+      "question": "Cuando ves contenido en línea, ¿qué te genera más curiosidad: videos sobre ciberataques, tutoriales de programación, o noticias sobre IA y el futuro?",
+      "user_answer": "lo de programacion"
+    },
+    {
+      "question_id": "Q11",
+      "question": "En proyectos grupales, ¿te sentís más cómodo organizando y repartiendo tareas, o concentrándote solo en tu parte técnica para que quede purete?",
+      "user_answer": "parte tecnica"
+    },
+    {
+      "question_id": "Q12",
+      "question": "Imaginate que tu mamá viene muy frustrada con un problema en su computadora. ¿Priorizaste arreglar el problema o te enfocaste en calmarla y explicarle el proceso con paciencia?",
+      "user_answer": "con paciencia"
+    },
+    {
+      "question_id": "Q13",
+      "question": "Imaginá que tenés dos opciones: 1) Diseñar y construir un auto futurista desde cero. 2) Agarrar un auto clásico y 'tunearlo' para que sea el más rápido y seguro de todos. ¿Qué desafío te divierte más?",
+      "user_answer": "2"
+    },
+    {
+      "question_id": "Q14",
+      "question": "Si pudieras elegir, ¿preferirías trabajar en un proyecto que es muy estable y predecible, o en uno donde tenés que aprender tecnologías completamente nuevas con plazos ajustados?",
+      "user_answer": "plazos ajustados"
+    },
+    {
+      "question_id": "Q15",
+      "question": "Cuando tenés que convencer o explicar una idea, ¿tu herramienta más fuerte son los números y la lógica, o las historias y las imágenes atractivas?",
+      "user_answer": "logica"
+    },
+    {
+      "question_id": "Q16",
+      "question": "Si pudieras tener un 'superpoder' en tu futuro trabajo, ¿cuál elegirías? ¿El poder de resolver cualquier problema complejo vos solo, tener una estabilidad económica increíble, o ver que tu trabajo ayuda directamente a la gente de tu comunidad?",
+      "user_answer": "lo de estabidlidad"
+    },
+    {
+      "question_id": "Q17",
+      "question": "Pensá en internet como una gran ciudad. ¿Qué te da más curiosidad? A) Diseñar las fachadas (webs), B) entender el sistema de calles y electricidad, C) planificar la seguridad, D) Planificar el proyecto como un todo.",
+      "user_answer": "c"
+    },
+    {
+      "question_id": "Q18",
+      "question": "¿Cuál es tu meta profesional en 5 años? ¿Te ves liderando un equipo, siendo el experto técnico más profundo, o emprendiendo y creando tu propia startup?",
+      "user_answer": "liderando"
+    },
+    {
+      "question_id": "Q19",
+      "question": "Imaginate en el futuro, ya trabajando en tecnología. ¿Qué te haría sentir más orgulloso? ¿Ser la persona a la que todos consultan por un tema técnico muy difícil, liderar un equipo que lanzó un producto exitoso, o crear una solución que mejoró la vida de tu barrio?",
+      "user_answer": "mejoró la vida"
+    },
+    {
+      "question_id": "Q20",
+      "question": "¿Qué tan cómodo te sentís con la idea de que en este mundo tech el aprendizaje es continuo y vas a tener que dedicar tiempo extra constantemente a certificarte o estudiar?",
+      "user_answer": "si bien con eso"
+    }
+  ],
+  "puntuaciones": [
+    {
+      "question_id": "Q01",
+      "user_answer": "Me encanta resolver los problemas logicos"
+    },
+    {
+      "question_id": "Q02",
+      "user_answer": "SI soy los que desarma un aparto viejo"
+    },
+    {
+      "question_id": "Q03",
+      "user_answer": "es muy facil"
+    },
+    {
+      "question_id": "Q04",
+      "user_answer": "si aburrido"
+    },
+    {
+      "question_id": "Q05",
+      "user_answer": "siempre busco intentar mas"
+    },
+    {
+      "question_id": "Q06",
+      "user_answer": "me sorprendio tinder"
+    },
+    {
+      "question_id": "Q07",
+      "user_answer": "salud me gustaria resolver"
+    },
+    {
+      "question_id": "Q08",
+      "user_answer": "por dentro"
+    },
+    {
+      "question_id": "Q09",
+      "user_answer": "si eso segundo que decis"
+    },
+    {
+      "question_id": "Q10",
+      "user_answer": "lo de programacion"
+    },
+    {
+      "question_id": "Q11",
+      "user_answer": "parte tecnica"
+    },
+    {
+      "question_id": "Q12",
+      "user_answer": "con paciencia"
+    },
+    {
+      "question_id": "Q13",
+      "user_answer": "2"
+    },
+    {
+      "question_id": "Q14",
+      "user_answer": "plazos ajustados"
+    },
+    {
+      "question_id": "Q15",
+      "user_answer": "logica"
+    },
+    {
+      "question_id": "Q16",
+      "user_answer": "lo de estabidlidad"
+    },
+    {
+      "question_id": "Q17",
+      "user_answer": "c"
+    },
+    {
+      "question_id": "Q18",
+      "user_answer": "liderando"
+    },
+    {
+      "question_id": "Q19",
+      "user_answer": "mejoró la vida"
+    },
+    {
+      "question_id": "Q20",
+      "user_answer": "si bien con eso"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id_user": "tester",
+  "session_id": "conv-cli",
+  "created_at": "2025-10-02T01:07:53.856410",
+  "vector_usuario": {
+    "user_answer": 2.0
+  },
+  "top_carreras": [
+    {
+      "carrera": "Desarrollador de Software",
+      "score": 0.0
+    },
+    {
+      "carrera": "Analista de Ciberseguridad",
+      "score": 0.0
+    },
+    {
+      "carrera": "Analista de Datos",
+      "score": 0.0
+    }
+  ],
+  "puntuaciones": [
+    {
+      "question_id": "Q01",
+      "user_answer": "Me encanta resolver los problemas logicos"
+    },
+    {
+      "question_id": "Q02",
+      "user_answer": "SI soy los que desarma un aparto viejo"
+    },
+    {
+      "question_id": "Q03",
+      "user_answer": "es muy facil"
+    },
+    {
+      "question_id": "Q04",
+      "user_answer": "si aburrido"
+    },
+    {
+      "question_id": "Q05",
+      "user_answer": "siempre busco intentar mas"
+    },
+    {
+      "question_id": "Q06",
+      "user_answer": "me sorprendio tinder"
+    },
+    {
+      "question_id": "Q07",
+      "user_answer": "salud me gustaria resolver"
+    },
+    {
+      "question_id": "Q08",
+      "user_answer": "por dentro"
+    },
+    {
+      "question_id": "Q09",
+      "user_answer": "si eso segundo que decis"
+    },
+    {
+      "question_id": "Q10",
+      "user_answer": "lo de programacion"
+    },
+    {
+      "question_id": "Q11",
+      "user_answer": "parte tecnica"
+    },
+    {
+      "question_id": "Q12",
+      "user_answer": "con paciencia"
+    },
+    {
+      "question_id": "Q13",
+      "user_answer": "2"
+    },
+    {
+      "question_id": "Q14",
+      "user_answer": "plazos ajustados"
+    },
+    {
+      "question_id": "Q15",
+      "user_answer": "logica"
+    },
+    {
+      "question_id": "Q16",
+      "user_answer": "lo de estabidlidad"
+    },
+    {
+      "question_id": "Q17",
+      "user_answer": "c"
+    },
+    {
+      "question_id": "Q18",
+      "user_answer": "liderando"
+    },
+    {
+      "question_id": "Q19",
+      "user_answer": "mejoró la vida"
+    },
+    {
+      "question_id": "Q20",
+      "user_answer": "si bien con eso"
+    }
+  ],
+  "interview_summary_path": "your_path\\data\\interviews\\tester_conv-cli_20251002010743.json"
+}

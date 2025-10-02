@@ -1,91 +1,37 @@
 # itti_academy
 
-## Descripción
-plataforma de multiagente para enseñanza de it
+## Prop�sito y alcance
+Plataforma educativa con un agente conversacional que gu�a a j�venes (15�25 a�os) a trav�s de saludo, entrevista vocacional y recomendaciones finales.
 
-## Arquitectura Hexagonal
+## Arquitectura (resumen)
+- **LangGraph**: `agents/langgraph/grafo.py` arma el flujo y conecta cada nodo.
+- **Nodos** (`agents/nodos/*`): clases que heredan de `NodoBase` para bienvenida, router, entrevistador, analista, memoria, etc.
+- **Dominio** (`domain/value_objects`): contratos y estructuras tipadas del estado.
+- **Infraestructura** (`infrastructure/config/settings.py` y adaptadores): configuraci�n LLM y rutas de datos.
+- **Prompts** (`agents/prompts/*.md`): plantillas Markdown inyectadas en los nodos que usan LLM.
 
-### Estructura del Proyecto
-```
-itti_academy/
-├── src/
-│   ├── domain/
-│   │   ├── entities/
-│   │   ├── value_objects/
-│   │   ├── repositories/
-│   │   └── services/
-│   ├── application/
-│   │   ├── use_cases/
-│   │   └── services/
-│   ├── infrastructure/
-│   │   ├── adapters/
-│   │   └── repositories/
-│   ├── agents/
-│   │   ├── nodos/
-│   │   ├── prompts/
-│   │   └── langgraph/
-│   └── utiles/
-├── tests/
-└── entrypoints/
-    ├── api/
-    └── streamlit/
-```
+## Stack
+- Python 3.11 (entorno `.venv`).
+- LangGraph / LangChain / langchain-openai (advertencias recientes sugieren langchain-openai�0.3).
+- NumPy para m�tricas de similitud.
 
-## Instalación
+## C�mo ejecutar
+1. Activar el entorno virtual:
+   ```bash
+   .venv\Scripts\activate   # Windows
+   source .venv/bin/activate # macOS/Linux
+   ```
+2. Configurar `.env` (claves LLM, rutas) y asegurarse de que existan:
+   - `data/Documentos/preguntas_perfilamiento.json`
+   - `data/Documentos/carreras_academy.json`
+3. Probar el flujo desde consola interactiva:
+   ```bash
+   python tests/manual_chat.py
+   ```
+   El script usa `input()`, por lo que debe correrse en una terminal (no en runners sin stdin).
 
-```bash
-# Activar entorno virtual
-source .venv/bin/activate  # Linux/Mac
-# o
-.venv\\Scripts\\activate  # Windows
-```
-### Instalar dependencias
-```bash
-
-uv sync --active
-# install pre-commit
-uv pip install -e ".[dev]"
-pre-commit install
-# install fastapi
-uv pip install -e ".[web]"
-# install streamlit
-uv pip install -e ".[streamlit]"
-
-```
-### Set .env variables
-```bash
-cp .env.example .env
-```
-Editar `.env` con las variables necesarias, como la API_KEY.
-
-### Levantar FastAPI
-```bash
-uvicorn entrypoints.api.main:app --reload
-```
-### Levantar streamlit
-```bash
-streamlit run entrypoints/streamlit/main.py
-```
-
-### Run coverage
-```bash
-pytest --cov=test_agent --cov-report=html
-```
-
-
-### Componentes Principales
-
-#### Domain Layer
-- **Value Objects**: `UserState` (para el estado del agente en LangGraph), `ConversationStatus`, `MessageRole`, `VALID_INTENTIONS`.
-
-#### Infrastructure Layer
-- **LLM Adapters**: `LLMProvider` para la creación de instancias de modelos de lenguaje (actualmente configurado para OpenAI).
-- **Config**: Gestión de la configuración de la aplicación, como las claves de API y los nombres de los modelos.
-- **Logging**: Configuración del sistema de logs para la aplicación.
-
-#### Agents Layer
-- **LangGraph Integration**: `grafo.py` define el flujo conversacional utilizando `StateGraph`.
-- **Node Implementations**: Nodos modulares que representan los pasos en el grafo, como `NodoRouter`, `NodoWelcome`, `NodoFinish`, `NodoMemory`, `NodoFallbackAnswer` y `NodoSubRouter`.
-- **Prompts**: Plantillas de prompts en archivos Markdown para guiar las respuestas del LLM.
-## Autor
-Nicolás Canese
+## Cambios recientes
+- Los nodos `entrevistador` y `analista` se migraron a `agents/nodos/*`, heredando de `NodoBase` y usando prompts Markdown.
+- El prompt `entrevistador_agent.md` se movi� a `agents/prompts/` y ahora usa placeholders alineados con LangGraph.
+- `_invoke_llm` del entrevistador volvi� al enfoque directo (prompt JSON + parseo manual) para evitar errores de `with_structured_output`.
+- Se a�adieron rutas fallback para cargar preguntas/recomendaciones y sanitizaci�n b�sica de respuestas del LLM.

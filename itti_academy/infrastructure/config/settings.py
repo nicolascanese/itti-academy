@@ -18,6 +18,8 @@ AWS_SECRET_ACCESS_KEY = os.getenv("AWS_SECRET_ACCESS_KEY")
 AWS_SESSION_TOKEN = os.getenv("AWS_SESSION_TOKEN")
 
 # Application Configuration
+
+
 CONVERSATIONS_BASE_PATH = os.getenv("CONVERSATIONS_BASE_PATH", "data/conversations/")
 MEMORY_PATH = os.getenv("MEMORY_PATH", "data/memory/")
 PROMPTS_PATH = os.getenv("PROMPTS_PATH", "agents/prompts")

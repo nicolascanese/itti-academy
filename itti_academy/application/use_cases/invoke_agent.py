@@ -2,7 +2,8 @@ from typing import Any, Dict, Optional, Tuple
 
 from itti_academy.agents.langgraph.grafo import app  # Importamos el grafo compilado
 from itti_academy.application.ports.input.agent_input_port import AgentInputPort
-from itti_academy.domain.value_objects.agent_state import UserState
+from itti_academy.domain.value_objects.agent_state import UserState, apply_state_defaults
+
 
 
 class InvokeAgentUseCase(AgentInputPort):
@@ -51,7 +52,8 @@ class InvokeAgentUseCase(AgentInputPort):
         if "next_node" not in state:
             state["next_node"] = "nodo_router"
         # Invocar el grafo con el estado actualizado
-        final_state = app.invoke({**state, **user_state})
+        state = apply_state_defaults({**state, **user_state})
+        final_state = app.invoke(state)
         # Obtener la respuesta del agente
         respuesta = final_state.get("response")
         if respuesta is None:

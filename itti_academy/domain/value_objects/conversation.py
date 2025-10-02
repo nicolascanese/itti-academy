@@ -46,16 +46,14 @@ VALID_INTENTIONS_DEMO = {
 
 
 VALID_INTENTIONS = {
-    "nodos": ["welcome", "finish", "fallback_answer", "demo"],
+    "nodos": ["welcome", "finish", "entrevistador", "analista", "fallback_answer", "demo"],
     "descripcion": [
-        "Inicio de la conversación o saludo. El usuario busca saludar, "
-        "presentarse o recuperar el hilo inicial.",
-        "El usuario desea terminar la sesión, cerrar la conversación o "
-        "darla por finalizada.",
-        "El mensaje no expresa una intención clara relacionada con "
-        "productos/inversiones o está fuera de dominio. Usar para "
-        "redirección o pedir clarificación.",
-        "Prueba de que el flujo sirve y que entre al agente demo, haga "
-        "la operación y regrese al flujo principal.",
+        "Inicio de la conversacion o saludo. El usuario busca saludar, presentarse o recuperar el hilo inicial.",
+        "El usuario desea terminar la sesion, cerrar la conversacion o darla por finalizada.",
+        "Ingreso al flujo de entrevista vocacional para recopilar informacion del usuario.",
+        "Analisis y recomendacion de carreras segun la informacion recopilada.",
+        "El mensaje no expresa una intencion clara relacionada con productos/inversiones o esta fuera de dominio. Usar para redireccion o pedir clarificacion.",
+        "Prueba de que el flujo sirve y que entre al agente demo, haga la operacion y regrese al flujo principal.",
     ],
 }
+

@@ -1,0 +1,40 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "¿Cuál es el objetivo final de un código de software bien escrito?",
+  "descripcion": "Banco canónico de preguntas y opciones para el test vocacional de itti Academy.",
+  "preguntas": [
+    {
+      "id": "Q03",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Estás en la sala de computación de tu colegio, rodeado de tus compañeros que están trabajando en un proyecto de programación. De repente, el profe te lanza una pregunta crucial: '¿Cuál es el objetivo final de un código de software bien escrito?'. Tenés que decidir, ¿qué es lo que realmente valorás en tu trabajo?",
+      "pregunta_original": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Optás por resolver un problema complicado de la manera más limpia posible, porque sabés que la elegancia y la eficiencia son clave para destacar. 'Un código tiene que ser como un buen asado, ¡si no está bien hecho, no sirve!', pensás mientras mirás la pantalla.",
+          "texto_original": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible."
+        },
+        {
+          "id": "B",
+          "texto": "Preferís crear un sistema que nunca falle, porque no hay nada más frustrante que un código que se cae. Te acordás de esa vez que la red de tu barrio se cayó y no pudiste ver tu serie favorita. 'La fiabilidad es lo más importante', te decís.",
+          "texto_original": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle."
+        },
+        {
+          "id": "C",
+          "texto": "Tu objetivo es que el usuario disfrute de una experiencia visual fluida, así que pensás en hacer que todo se vea espectacular. 'Si no es atractivo, nadie lo usará', te repites mientras ajustás los colores y formatos.",
+          "texto_original": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable."
+        },
+        {
+          "id": "D",
+          "texto": "Sabés que el análisis de datos es el futuro, así que te decidís a optar por un código que procese información a gran velocidad. 'En tiempos de información, ¡el que no corre vuela!', reflexionás mientras mirás a tus compañeros que están más enfocados en lo estético.",
+          "texto_original": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-08T20:56:50.291197",
+  "tono_utilizado": "entrenador",
+  "preguntas_generadas": [
+    "Q03"
+  ]
+}

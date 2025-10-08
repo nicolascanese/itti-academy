@@ -1,13 +1,14 @@
-"""Módulo principal de la API para el Agente Conversacional."""
+﻿"""Módulo principal de la API para el Agente Conversacional."""
 
 from typing import Dict
 
-from fastapi import Depends, FastAPI
+from fastapi import Depends, FastAPI, HTTPException
 
 from itti_academy.application.ports.input.agent_input_port import AgentInputPort
 from itti_academy.application.use_cases.invoke_agent import InvokeAgentUseCase
+from itti_academy.services import generate_paraphrased_questionnaire
 
-from .models import InvokeRequest, InvokeResponse
+from .models import InvokeRequest, InvokeResponse, ParaphraseRequest, ParaphraseResponse
 
 app = FastAPI(
     title="Agente Conversacional - API",
@@ -18,13 +19,8 @@ app = FastAPI(
 
 # Dependencia para obtener el caso de uso
 def get_invoke_agent_use_case() -> AgentInputPort:
-    """
-    Esta función actúa como un proveedor de dependencias.
+    """Retorna el caso de uso de invocación del agente."""
 
-    En una aplicación más compleja, aquí se podría manejar la creación
-    de instancias con sus dependencias de una manera más sofisticada
-    (ej. un contenedor de inyección de dependencias).
-    """
     return InvokeAgentUseCase()
 
 
@@ -33,12 +29,8 @@ def invoke_agent(
     request: InvokeRequest,
     agent_use_case: AgentInputPort = Depends(get_invoke_agent_use_case),  # noqa: B008
 ) -> InvokeResponse:
-    """
-    Endpoint principal para interactuar con el agente.
+    """Endpoint principal para interactuar con el agente."""
 
-    Recibe un mensaje de usuario y el estado de la conversación, y devuelve
-    la respuesta generada por el agente.
-    """
     response_message, updated_state = agent_use_case.invoke(
         user_id=request.user_id,
         conversation_id=request.conversation_id,
@@ -50,7 +42,42 @@ def invoke_agent(
     return InvokeResponse(response=response_message, state=updated_state)
 
 
+@app.post("/questionnaires/paraphrased", response_model=ParaphraseResponse)
+def paraphrase_questionnaire(request: ParaphraseRequest) -> ParaphraseResponse:
+    """Genera un cuestionario multiopción en lenguaje coloquial."""
+
+    temperature = request.temperature if request.temperature is not None else 0.5
+    try:
+        payload = generate_paraphrased_questionnaire(
+            id_cuestionario=request.questionnaire_id,
+            temperature=temperature,
+            tono=request.tono,
+            preguntas=request.preguntas,
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+    questionnaire_id = str(
+        payload.get("id_cuestionario")
+        or request.questionnaire_id
+        or "default"
+    )
+    saved_path = payload.get("saved_path") if isinstance(payload.get("saved_path"), str) else None
+    tono_utilizado = payload.get("tono_utilizado")
+    preguntas_generadas = payload.get("preguntas_generadas")
+
+    return ParaphraseResponse(
+        questionnaire_id=questionnaire_id,
+        generated_at=payload.get("generated_at"),
+        tono_utilizado=tono_utilizado if isinstance(tono_utilizado, str) else None,
+        preguntas_generadas=list(preguntas_generadas) if isinstance(preguntas_generadas, list) else None,
+        saved_path=saved_path,
+        paraphrased_questionnaire=payload,
+    )
+
+
 @app.get("/")
 def read_root() -> Dict[str, str]:
     """Endpoint de bienvenida."""
+
     return {"message": "Bienvenido a la API del Agente Conversacional"}

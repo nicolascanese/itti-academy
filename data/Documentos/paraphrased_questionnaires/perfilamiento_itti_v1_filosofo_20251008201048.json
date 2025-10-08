@@ -1,0 +1,98 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "Cuestionario de Perfilamiento en Tecnologías",
+  "descripcion": "Banco canónico de preguntas y opciones para el test vocacional de itti Academy.",
+  "preguntas": [
+    {
+      "id": "Q01",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Ante un problema complejo en un proyecto, ¿cuál es el primer impulso que sientes?",
+      "pregunta_original": "Te enfrentas a un problema complejo en un proyecto. ¿Cuál es tu primer instinto?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Descomponerlo en partes más pequeñas y lógicas, la causa raíz hallar.",
+          "texto_original": "Descomponerlo en partes más pequeñas y lógicas para encontrar la causa raíz."
+        },
+        {
+          "id": "B",
+          "texto": "Reunir a los involucrados, sus perspectivas entender y juntos buscar solución.",
+          "texto_original": "Organizar una reunión con los involucrados para entender sus perspectivas y buscar una solución juntos."
+        },
+        {
+          "id": "C",
+          "texto": "Imaginar soluciones nuevas y creativas, aunque poco convencionales parezcan.",
+          "texto_original": "Imaginar varias soluciones completamente nuevas y creativas, aunque parezcan poco convencionales."
+        },
+        {
+          "id": "D",
+          "texto": "Analizar los datos disponibles, patrones o tendencias que expliquen el problema buscar.",
+          "texto_original": "Analizar los datos disponibles para ver si revelan algún patrón o tendencia que explique el problema."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "¿Qué tipo de enigma disfrutas más resolver, tú?",
+      "pregunta_original": "¿Qué tipo de \"puzzle\" disfrutas más resolver?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Un sistema que no funciona, investigar capa por capa hasta el fallo oculto hallar.",
+          "texto_original": "Un sistema que no funciona y debes investigar capa por capa hasta encontrar el fallo oculto."
+        },
+        {
+          "id": "B",
+          "texto": "Entender por qué un producto no es adoptado, qué necesidad real no se cubre.",
+          "texto_original": "Entender por qué un producto no está siendo adoptado por los usuarios y qué necesidad real no se está cubriendo."
+        },
+        {
+          "id": "C",
+          "texto": "Crear reglas y mecánicas de un juego, para que divertido y desafiante sea.",
+          "texto_original": "Crear las reglas y mecánicas de un juego para que sea divertido y desafiante."
+        },
+        {
+          "id": "D",
+          "texto": "Descifrar un código o hallar vulnerabilidad, antes que otro lo haga.",
+          "texto_original": "Descifrar un código o encontrar una vulnerabilidad antes de que alguien más lo haga."
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Para ti, ¿cuál es el propósito último de un código de software bien escrito?",
+      "pregunta_original": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "La elegancia y eficiencia; resolver un problema complejo de forma limpia.",
+          "texto_original": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible."
+        },
+        {
+          "id": "B",
+          "texto": "La fiabilidad; integrarse en un sistema automatizado, nunca fallar.",
+          "texto_original": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle."
+        },
+        {
+          "id": "C",
+          "texto": "La interactividad; crear experiencia de usuario fluida y visualmente agradable.",
+          "texto_original": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable."
+        },
+        {
+          "id": "D",
+          "texto": "La capacidad de procesamiento; manejar y analizar grandes datos a alta velocidad.",
+          "texto_original": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-08T20:10:48.594817",
+  "tono_utilizado": "filosofo",
+  "preguntas_generadas": [
+    "Q01",
+    "Q02",
+    "Q03"
+  ]
+}

@@ -28,6 +28,10 @@ class NodoRouter(NodoBase):
             return "analista"
         if state.get("awaiting_score") or state.get("need_next_question"):
             return "entrevistador"
+        if state.get("collecting_details"):
+            return "entrevistador"
+        if state.get("current_question_dialog"):
+            return "entrevistador"
         if state.get("conversation_history"):
             return "entrevistador"
         return None

@@ -13,7 +13,6 @@ class UserState(TypedDict, total=False):
     mensajes_previos: Optional[List[Dict[str, str]]]
     fecha_inicio: Optional[str]
     next_node: Optional[str]
-    next_node_sub: Optional[str]
     conversation_status: Optional[str]
     saludo_mostrado: Optional[bool]
     error: Optional[str]
@@ -35,6 +34,9 @@ class UserState(TypedDict, total=False):
     memory_processed: Optional[bool]
     memory_summary: Optional[str]
     fallback_triggered: Optional[bool]
+    collecting_details: Optional[bool]
+    current_followup_turn: Optional[int]
+    current_question_dialog: Optional[List[Dict[str, str]]]
 
 
 DEFAULT_STATE_SCHEMA: Dict[str, Any] = {
@@ -57,6 +59,9 @@ DEFAULT_STATE_SCHEMA: Dict[str, Any] = {
     "memory_processed": False,
     "memory_summary": None,
     "fallback_triggered": False,
+    "collecting_details": False,
+    "current_followup_turn": 0,
+    "current_question_dialog": [],
 }
 
 
@@ -103,5 +108,13 @@ def apply_state_defaults(state: UserState) -> UserState:
     merged.setdefault("memory_summary", None)
     merged.setdefault("fallback_triggered", False)
     merged.setdefault("context_data", {})
+
+    merged["collecting_details"] = bool(merged.get("collecting_details") or False)
+    merged["current_followup_turn"] = int(merged.get("current_followup_turn") or 0)
+    dialog = merged.get("current_question_dialog")
+    if isinstance(dialog, list):
+        merged["current_question_dialog"] = list(dialog)
+    else:
+        merged["current_question_dialog"] = []
 
     return cast(UserState, merged)

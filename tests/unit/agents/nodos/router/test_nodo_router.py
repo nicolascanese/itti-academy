@@ -41,10 +41,10 @@ def test_init_sets_attributes():
 )
 @patch(
     'itti_academy.agents.nodos.router.nodo_router.VALID_INTENTIONS',
-    {"nodos": ["demo", "finish"]},
+    {"nodos": ["entrevistador", "finish"]},
 )
 def test_process_valid_intent(mock_valid_intentions, mock_gen, mock_load):
-    llm = MockLLM(return_value=IntencionUsuario(intencion="demo"))
+    llm = MockLLM(return_value=IntencionUsuario(intencion="entrevistador"))
     logger = MagicMock()
     nodo = NodoRouter(llm_model=llm)
     nodo.logger = logger
@@ -52,7 +52,7 @@ def test_process_valid_intent(mock_valid_intentions, mock_gen, mock_load):
     state = {'input_usuario': 'test', 'mensajes_previos': []}
     result = nodo.process(state)
 
-    assert result['next_node'] == 'demo'
+    assert result['next_node'] == 'entrevistador'
     assert result['conversation_status'] == 'active'
 
 
@@ -63,7 +63,7 @@ def test_process_valid_intent(mock_valid_intentions, mock_gen, mock_load):
 )
 @patch(
     'itti_academy.agents.nodos.router.nodo_router.VALID_INTENTIONS',
-    {"nodos": ["demo", "finish"]},
+    {"nodos": ["entrevistador", "finish"]},
 )
 def test_process_ninguna_intent(mock_valid_intentions, mock_gen, mock_load):
     llm = MockLLM(return_value=IntencionUsuario(intencion="ninguna"))
@@ -85,7 +85,7 @@ def test_process_ninguna_intent(mock_valid_intentions, mock_gen, mock_load):
 )
 @patch(
     'itti_academy.agents.nodos.router.nodo_router.VALID_INTENTIONS',
-    {"nodos": ["demo", "finish"]},
+    {"nodos": ["entrevistador", "finish"]},
 )
 def test_process_invalid_intent(mock_valid_intentions, mock_gen, mock_load):
     llm = MockLLM(return_value=IntencionUsuario(intencion="invalid"))

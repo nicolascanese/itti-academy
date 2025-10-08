@@ -1,4 +1,4 @@
-"""Herramienta para obtener memorias/resúmenes de usuario."""
+﻿"""Herramienta para obtener memorias/resúmenes de usuario."""
 
 import glob
 import json
@@ -20,7 +20,7 @@ def get_memoria(id_user: str) -> List[Any]:
     archivos = glob.glob(os.path.join(ruta, f"*{numero}*.json"))
 
     if not archivos:
-        return ["Sin información previa del cliente."]
+        return ["Sin información previa de la persona usuaria."]
 
     # Lista para guardar los resúmenes
     resumenes = []

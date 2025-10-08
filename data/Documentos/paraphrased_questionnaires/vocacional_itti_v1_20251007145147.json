@@ -1,0 +1,575 @@
+{
+  "id_cuestionario": "vocacional_itti_v1",
+  "title_original": "Cuestionario Vocacional Tech",
+  "title_paraphrased": "Cuestionario Vocacional Tech",
+  "description_original": "Banco canónico de preguntas y opciones para el test vocacional de itti_academy.",
+  "description_paraphrased": "Banco canónico de preguntas y opciones para el test vocacional de itti_academy.",
+  "metadata": {
+    "language": "es",
+    "version": "1.0",
+    "author": "itti_academy"
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "topic": "resolucion_problemas_logica",
+      "question": "Estás con un problema complicado en un proyecto. ¿Qué es lo primero que haces?",
+      "original_prompt": "Te enfrentas a un problema complejo en un proyecto. ¿Cuál es tu primer instinto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dividirlo en partes más pequeñas para ver de dónde viene el problema.",
+          "original_text": "Descomponerlo en partes más pequeñas y lógicas para encontrar la causa raíz."
+        },
+        {
+          "id": "B",
+          "text": "Juntar a todos los involucrados para escuchar sus opiniones y buscar soluciones juntos.",
+          "original_text": "Organizar una reunión con los involucrados para entender sus perspectivas y buscar una solución juntos."
+        },
+        {
+          "id": "C",
+          "text": "Pensar en varias soluciones creativas, aunque parezcan locas.",
+          "original_text": "Imaginar varias soluciones completamente nuevas y creativas, aunque parezcan poco convencionales."
+        },
+        {
+          "id": "D",
+          "text": "Mirar los datos disponibles para ver si hay algún patrón que explique el problema.",
+          "original_text": "Analizar los datos disponibles para ver si revelan algún patrón o tendencia que explique el problema."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "topic": "resolucion_problemas_logica",
+      "question": "¿Qué tipo de rompecabezas te gusta más resolver?",
+      "original_prompt": "¿Qué tipo de \"puzzle\" disfrutas más resolver?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un sistema que no funciona y hay que investigar capa por capa para encontrar el fallo.",
+          "original_text": "Un sistema que no funciona y debes investigar capa por capa hasta encontrar el fallo oculto."
+        },
+        {
+          "id": "B",
+          "text": "Saber por qué un producto no lo usan los usuarios y qué necesidad no se está cubriendo.",
+          "original_text": "Entender por qué un producto no está siendo adoptado por los usuarios y qué necesidad real no se está cubriendo."
+        },
+        {
+          "id": "C",
+          "text": "Crear las reglas y mecánicas de un juego para que sea divertido.",
+          "original_text": "Crear las reglas y mecánicas de un juego para que sea divertido y desafiante."
+        },
+        {
+          "id": "D",
+          "text": "Descifrar un código o encontrar una falla antes que alguien más.",
+          "original_text": "Descifrar un código o encontrar una vulnerabilidad antes de que alguien más lo haga."
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "topic": "resolucion_problemas_logica",
+      "question": "Para vos, ¿cuál es el objetivo de un código de software bien hecho?",
+      "original_prompt": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que sea elegante y eficiente; que resuelva un problema complicado de la mejor manera.",
+          "original_text": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible."
+        },
+        {
+          "id": "B",
+          "text": "Que sea confiable; que se integre bien en un sistema automatizado y nunca falle.",
+          "original_text": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle."
+        },
+        {
+          "id": "C",
+          "text": "Que sea interactivo; que brinde una experiencia de usuario fluida y linda.",
+          "original_text": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable."
+        },
+        {
+          "id": "D",
+          "text": "Que tenga buena capacidad de procesamiento; que maneje muchos datos rápido.",
+          "original_text": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "topic": "empatia_enfoque_usuario",
+      "question": "Al desarrollar un nuevo producto, ¿qué es lo más importante para vos?",
+      "original_prompt": "En el desarrollo de un nuevo producto, ¿qué es lo más importante para ti?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que la tecnología interna sea fuerte, segura y pueda crecer.",
+          "original_text": "Que la tecnología interna sea robusta, segura y escalable."
+        },
+        {
+          "id": "B",
+          "text": "Que el producto resuelva una necesidad real y sea fácil y agradable de usar.",
+          "original_text": "Que el producto resuelva una necesidad real y sea increíblemente fácil y agradable de usar."
+        },
+        {
+          "id": "C",
+          "text": "Que se entregue rápido y sin errores al usuario.",
+          "original_text": "Que se entregue de forma rápida y continua al usuario, sin errores en el proceso."
+        },
+        {
+          "id": "D",
+          "text": "Que la interfaz visual sea linda y funcione bien en todos los dispositivos.",
+          "original_text": "Que la interfaz visual sea atractiva y funcione perfectamente en todos los dispositivos."
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "topic": "empatia_enfoque_usuario",
+      "question": "Si alguien te dice que no sabe usar una función de tu producto, ¿qué pensás primero?",
+      "original_prompt": "Alguien te dice que no entiende cómo usar una funcionalidad de tu producto. ¿Qué piensas primero?",
+      "options": [
+        {
+          "id": "A",
+          "text": "\"Necesito saber qué parte no le resulta clara. Voy a preguntarle más\".",
+          "original_text": "\"Necesito entender qué parte del flujo no es intuitiva para él o ella. Voy a preguntarle más\"."
+        },
+        {
+          "id": "B",
+          "text": "\"Puede que haya un error técnico. Voy a replicar sus pasos para encontrar el problema\".",
+          "original_text": "\"Probablemente hay un error técnico. Replicaré sus pasos para encontrar el bug en el código\"."
+        },
+        {
+          "id": "C",
+          "text": "\"Es un uso que no habíamos contemplado. ¿Puede ser un riesgo para la seguridad?\".",
+          "original_text": "\"Es un caso de uso que no habíamos previsto. ¿Podría representar un riesgo para la seguridad?\"."
+        },
+        {
+          "id": "D",
+          "text": "\"Debemos asegurarnos de que el diseño y las instrucciones sean lo más claras posible\".",
+          "original_text": "\"Debemos asegurarnos de que el diseño y las instrucciones visuales sean lo más claras posible\"."
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "topic": "empatia_enfoque_usuario",
+      "question": "Estás comenzando un proyecto desde cero. ¿Qué es lo más emocionante?",
+      "original_prompt": "Estás empezando un proyecto desde cero. ¿Cuál es el punto de partida más emocionante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La página en blanco: la chance de definir la visión, el público y los objetivos del producto.",
+          "original_text": "La página en blanco: la oportunidad de definir la visión, el público y los objetivos del producto."
+        },
+        {
+          "id": "B",
+          "text": "El taller de ideas: explorar conceptos y mecánicas que podrían ser divertidas.",
+          "original_text": "El taller de ideas: explorar conceptos de juego y mecánicas que podrían ser divertidas."
+        },
+        {
+          "id": "C",
+          "text": "La entrevista con el usuario: escuchar sus problemas para diseñar una solución útil.",
+          "original_text": "La entrevista con el usuario: escuchar sus problemas para diseñar una solución que realmente le sirva."
+        },
+        {
+          "id": "D",
+          "text": "El brief de diseño: recibir los conceptos visuales para empezar a darles vida con código.",
+          "original_text": "El brief de diseño: recibir los conceptos visuales para empezar a darles vida con código."
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "topic": "creatividad_imaginacion",
+      "question": "Si tuvieras total libertad en un proyecto, ¿qué preferirías crear?",
+      "original_prompt": "Si tuvieras total libertad en un proyecto, ¿qué preferirías crear?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un mundo interactivo con sus propias reglas, personajes e historias.",
+          "original_text": "Un mundo interactivo con sus propias reglas, personajes e historias."
+        },
+        {
+          "id": "B",
+          "text": "Un algoritmo que aprenda de los datos y tome decisiones inteligentes solo.",
+          "original_text": "Un algoritmo que aprenda de los datos y pueda tomar decisiones inteligentes por sí mismo."
+        },
+        {
+          "id": "C",
+          "text": "Una interfaz tan intuitiva y linda que se sienta como una extensión del usuario.",
+          "original_text": "Una interfaz tan intuitiva y bella que se sienta como una extensión natural del usuario."
+        },
+        {
+          "id": "D",
+          "text": "Una infraestructura en la nube tan potente y flexible que soporte cualquier idea futura.",
+          "original_text": "Una infraestructura en la nube tan potente y flexible que pueda soportar cualquier idea futura."
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "topic": "creatividad_imaginacion",
+      "question": "¿Qué frase describe mejor tu forma de pensar?",
+      "original_prompt": "¿Qué frase describe mejor tu forma de pensar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "\"Siempre hay una forma más eficiente y automatizada de hacer las cosas\".",
+          "original_text": "\"Siempre hay una manera más eficiente y automatizada de hacer las cosas\"."
+        },
+        {
+          "id": "B",
+          "text": "\"¿Y si intentamos algo que nunca se hizo antes para ver qué pasa?\".",
+          "original_text": "\"¿Y si intentamos algo que nunca se ha hecho antes para ver qué pasa?\"."
+        },
+        {
+          "id": "C",
+          "text": "\"¿Cómo podemos hacer esto más simple y claro para el usuario final?\".",
+          "original_text": "\"¿Cómo podemos hacer esto más simple y claro para el usuario final?\"."
+        },
+        {
+          "id": "D",
+          "text": "\"Debemos entender el 'porqué' antes de empezar a construir el 'qué'\".",
+          "original_text": "\"Debemos entender el 'porqué' antes de empezar a construir el 'qué'\"."
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "topic": "colaboracion_comunicacion",
+      "question": "En un equipo, ¿qué rol sueles asumir naturalmente?",
+      "original_prompt": "En un equipo, ¿qué rol sueles adoptar naturalmente?",
+      "options": [
+        {
+          "id": "A",
+          "text": "El que conecta a diferentes personas, asegurando que todos estén en la misma sintonía.",
+          "original_text": "El que conecta a diferentes personas, asegurando que todos estén en la misma página y el flujo de trabajo sea fluido."
+        },
+        {
+          "id": "B",
+          "text": "El que se enfoca en su tarea, asegurando que su parte del trabajo sea impecable.",
+          "original_text": "El que se enfoca en su tarea, asegurando que su parte del trabajo sea impecable y se integre bien con el resto."
+        },
+        {
+          "id": "C",
+          "text": "El que traduce la visión general en tareas concretas y prioridades claras.",
+          "original_text": "El que traduce la visión general en tareas concretas y prioridades claras para el equipo."
+        },
+        {
+          "id": "D",
+          "text": "El que colabora con perfiles creativos y técnicos para dar vida a una visión compartida.",
+          "original_text": "El que colabora estrechamente con perfiles creativos y técnicos para dar vida a una visión compartida."
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "topic": "colaboracion_comunicacion",
+      "question": "¿Qué situación laboral te frustra más?",
+      "original_prompt": "¿Qué situación de trabajo te genera más frustración?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Procesos manuales, repetitivos y lentos que podrían ser automatizados.",
+          "original_text": "Procesos manuales, repetitivos y lentos que podrían ser automatizados."
+        },
+        {
+          "id": "B",
+          "text": "Crear una funcionalidad sin saber a quién ayuda o qué problema resuelve.",
+          "original_text": "Construir una funcionalidad sin tener claro a quién ayuda o qué problema resuelve."
+        },
+        {
+          "id": "C",
+          "text": "Ver una interfaz mal diseñada o que no se ve bien en un dispositivo, aunque funcione.",
+          "original_text": "Ver una interfaz mal diseñada o que no se ve bien en un dispositivo, aunque funcione."
+        },
+        {
+          "id": "D",
+          "text": "Un sistema lento o inestable porque la base no es lo suficientemente fuerte.",
+          "original_text": "Un sistema lento o inestable porque la base no es lo suficientemente robusta."
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "topic": "pensamiento_analitico_datos",
+      "question": "Te dan acceso a una gran base de datos. ¿Qué hacés primero?",
+      "original_prompt": "Te dan acceso a una enorme base de datos. ¿Qué haces primero?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Busco patrones o anomalías que puedan revelar una verdad oculta o una oportunidad.",
+          "original_text": "Busco patrones, anomalías o correlaciones que puedan revelar una verdad oculta o una oportunidad."
+        },
+        {
+          "id": "B",
+          "text": "Pienso en cómo optimizar la estructura de la base de datos para que sea más rápida.",
+          "original_text": "Pienso en cómo optimizar la estructura de la base de datos para que las consultas sean más rápidas y seguras."
+        },
+        {
+          "id": "C",
+          "text": "Busco actividad sospechosa que pueda indicar una brecha de seguridad.",
+          "original_text": "Busco patrones de actividad sospechosa que puedan indicar una brecha de seguridad."
+        },
+        {
+          "id": "D",
+          "text": "La uso para validar hipótesis sobre qué funcionalidades son las más usadas.",
+          "original_text": "La uso para validar hipótesis sobre qué funcionalidades son las más usadas y cuáles no."
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "topic": "pensamiento_analitico_datos",
+      "question": "¿Qué te hace sentir más satisfecho?",
+      "original_prompt": "¿Qué te genera más satisfacción?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hacer que un modelo matemático aprenda y prediga resultados correctamente.",
+          "original_text": "Lograr que un modelo matemático aprenda y prediga resultados correctamente."
+        },
+        {
+          "id": "B",
+          "text": "Escribir un código que procesa información de manera muy eficiente.",
+          "original_text": "Escribir un código que procesa información de forma extremadamente eficiente y rápida."
+        },
+        {
+          "id": "C",
+          "text": "Monitorear gráficos en tiempo real y ver que todo funcione estable.",
+          "original_text": "Monitorear gráficos en tiempo real y ver que todos los sistemas funcionan de manera estable."
+        },
+        {
+          "id": "D",
+          "text": "Descubrir una debilidad en un sistema antes que un atacante.",
+          "original_text": "Descubrir una debilidad en un sistema antes de que un atacante lo haga."
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "topic": "atencion_detalle",
+      "question": "Cuando terminas una tarea, ¿qué te deja más tranquilo?",
+      "original_prompt": "Cuando terminas una tarea, ¿qué te deja más tranquilo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Saber que cada pixel está en su lugar y la interfaz se ve perfecta en todos los navegadores.",
+          "original_text": "Saber que cada pixel está en su lugar y la interfaz se ve perfecta en todos los navegadores."
+        },
+        {
+          "id": "B",
+          "text": "Haber revisado todas las vulnerabilidades y sentir que el sistema es seguro.",
+          "original_text": "Haber revisado todas las posibles vulnerabilidades y sentir que el sistema es una fortaleza."
+        },
+        {
+          "id": "C",
+          "text": "Confirmar que el código no solo funciona, sino que está limpio y es eficiente.",
+          "original_text": "Confirmar que el código no solo funciona, sino que está limpio, es eficiente y se integra sin problemas."
+        },
+        {
+          "id": "D",
+          "text": "Ver que un flujo de trabajo complejo ahora corre automáticamente, sin errores.",
+          "original_text": "Ver que un flujo de trabajo complejo ahora corre de forma automática, sin errores ni fricciones."
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "topic": "atencion_detalle",
+      "question": "Un pequeño error pasó desapercibido hasta el lanzamiento. ¿Cuál te molestaría más?",
+      "original_prompt": "Un pequeño error ha pasado desapercebido hasta el lanzamiento. ¿Cuál te molestaría más haber pasado por alto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un fallo de seguridad menor que, aunque poco probable, podría ser explotado.",
+          "original_text": "Un fallo de seguridad menor que, aunque improbable, podría ser explotado."
+        },
+        {
+          "id": "B",
+          "text": "Un texto mal alineado o un color incorrecto en un botón.",
+          "original_text": "Un texto mal alineado o un color incorrecto en un botón."
+        },
+        {
+          "id": "C",
+          "text": "Una consulta a la base de datos que es un poco ineficiente.",
+          "original_text": "Una consulta a la base de datos que es ligeramente ineficiente y podría ralentizar el sistema a gran escala."
+        },
+        {
+          "id": "D",
+          "text": "Un paso manual en el despliegue que debía estar automatizado.",
+          "original_text": "Un paso manual en el despliegue que se suponía que debía estar automatizado."
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "topic": "vision_estrategica_negocio",
+      "question": "¿Qué te parece más interesante?",
+      "original_prompt": "¿Qué te parece más interesante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Entender el mercado y la competencia para definir la dirección de un producto.",
+          "original_text": "Entender el mercado y la competencia para definir la dirección de un producto a largo plazo."
+        },
+        {
+          "id": "B",
+          "text": "Diseñar una arquitectura técnica que resuelva el problema actual y pueda crecer en el futuro.",
+          "original_text": "Diseñar una arquitectura técnica que no solo resuelva el problema de hoy, sino que pueda escalar masivamente en el futuro."
+        },
+        {
+          "id": "C",
+          "text": "Estar a la vanguardia de la tecnología, investigando nuevas capacidades.",
+          "original_text": "Estar en la frontera de la tecnología, investigando nuevas capacidades que podrían transformar cómo hacemos las cosas."
+        },
+        {
+          "id": "D",
+          "text": "Crear un plan de seguridad que proteja los activos importantes de la empresa.",
+          "original_text": "Crear un plan de defensa y seguridad que proteja los activos más importantes de la empresa."
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "topic": "vision_estrategica_negocio",
+      "question": "Cuando pensás en el futuro de la tecnología, ¿qué te genera más curiosidad?",
+      "original_prompt": "Cuando piensas en el futuro de la tecnología, ¿qué te genera más curiosidad?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cómo las empresas se adaptarán a infraestructuras 100% en la nube.",
+          "original_text": "Cómo las empresas se adaptarán a infraestructuras 100% en la nube y descentralizadas."
+        },
+        {
+          "id": "B",
+          "text": "El potencial de la IA para cambiar industrias y crear nuevos productos.",
+          "original_text": "El potencial de la IA para cambiar industrias enteras y crear nuevos productos."
+        },
+        {
+          "id": "C",
+          "text": "Cómo evolucionará la relación entre humanos y tecnología con nuevas interfaces.",
+          "original_text": "Cómo evolucionará la relación entre humanos y tecnología a través de nuevas interfaces (VR, AR, etc.)."
+        },
+        {
+          "id": "D",
+          "text": "Cuáles serán las próximas amenazas digitales y cómo nos defenderemos.",
+          "original_text": "Cuáles serán las próximas grandes amenazas digitales y cómo nos defenderemos de ellas."
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "topic": "motivaciones_preferencias",
+      "question": "¿Qué tipo de impacto preferís tener en un proyecto?",
+      "original_prompt": "¿Qué tipo de impacto prefieres tener en un proyecto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ser el \"guardián\" que protege el trabajo de todos y genera confianza.",
+          "original_text": "Ser el \"guardián\" que protege el trabajo de todos y da confianza a los usuarios."
+        },
+        {
+          "id": "B",
+          "text": "Ser el \"director de orquesta\" que guía una idea desde su inicio hasta el éxito.",
+          "original_text": "Ser el \"director de orquesta\" que guía una idea desde su concepción hasta el éxito."
+        },
+        {
+          "id": "C",
+          "text": "Ser el \"arquitecto de sueños\" que crea experiencias interactivas.",
+          "original_text": "Ser el \"arquitecto de sueños\" que construye experiencias interactivas para que otros las disfruten."
+        },
+        {
+          "id": "D",
+          "text": "Ser el \"motor\" que acelera la innovación y hace todo más rápido.",
+          "original_text": "Ser el \"motor\" que acelera la innovación y hace que todo el proceso sea más rápido y fiable."
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "topic": "motivaciones_preferencias",
+      "question": "¿Con qué tipo de herramientas te sentís más cómodo trabajando?",
+      "original_prompt": "¿Con qué tipo de herramientas te sentirías más a gusto trabajando?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plataformas en la nube como AWS, Azure o Google Cloud para construir infraestructura.",
+          "original_text": "Plataformas en la nube como AWS, Azure o Google Cloud para construir y desplegar infraestructura."
+        },
+        {
+          "id": "B",
+          "text": "Motores gráficos como Unity o Unreal Engine para crear mundos virtuales.",
+          "original_text": "Motores gráficos como Unity o Unreal Engine para crear mundos virtuales."
+        },
+        {
+          "id": "C",
+          "text": "Herramientas de diseño para crear experiencias de usuario.",
+          "original_text": "Herramientas de prototipado y diseño para crear experiencias de usuario."
+        },
+        {
+          "id": "D",
+          "text": "Lenguajes de programación y bases de datos para construir la lógica de una aplicación.",
+          "original_text": "Lenguajes de programación y bases de datos para construir la lógica interna de una aplicación."
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "topic": "motivaciones_preferencias",
+      "question": "Describe tu entorno de trabajo ideal.",
+      "original_prompt": "Describe tu entorno de trabajo ideal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uno donde puedo sumergirme en datos y algoritmos, experimentando.",
+          "original_text": "Uno donde puedo sumergirme en datos y algoritmos, experimentando y probando hipótesis."
+        },
+        {
+          "id": "B",
+          "text": "Uno dinámico, hablando con usuarios, desarrolladores y del negocio.",
+          "original_text": "Uno muy dinámico, hablando constantemente con usuarios, desarrolladores y stakeholders del negocio."
+        },
+        {
+          "id": "C",
+          "text": "Uno donde combino código y creatividad, viendo resultados visuales.",
+          "original_text": "Uno donde puedo combinar código y creatividad, viendo los resultados visuales de mi trabajo de forma inmediata."
+        },
+        {
+          "id": "D",
+          "text": "Uno donde me enfoco en resolver problemas lógicos complejos.",
+          "original_text": "Uno donde puedo enfocarme en resolver problemas lógicos complejos sin muchas interrupciones."
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "topic": "motivaciones_preferencias",
+      "question": "¿Qué te atrae más?",
+      "original_prompt": "¿Qué te atrae más?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trabajar en la parte visible de un producto, con lo que la gente interactúa.",
+          "original_text": "Trabajar en la parte visible y tangible de un producto, aquello con lo que la gente interactúa directamente."
+        },
+        {
+          "id": "B",
+          "text": "Trabajar \"tras bambalinas\", construyendo la lógica que hace que todo funcione.",
+          "original_text": "Trabajar \"tras bambalinas\", construyendo los cimientos sólidos y la lógica que hacen que todo funcione."
+        },
+        {
+          "id": "C",
+          "text": "Trabajar en la estrategia y el \"porqué\" del producto.",
+          "original_text": "Trabajar en la estrategia y el \"porqué\" del producto, definiendo qué se debe construir y por qué."
+        },
+        {
+          "id": "D",
+          "text": "Trabajar con conceptos abstractos como modelos matemáticos para crear \"inteligencia\".",
+          "original_text": "Trabajar con conceptos abstractos como modelos matemáticos para crear \"inteligencia\" a partir de datos."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-07T14:51:47.575247"
+}

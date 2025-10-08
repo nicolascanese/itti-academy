@@ -1,0 +1,98 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "Desafío de Resolución de Problemas",
+  "descripcion": "Poné a prueba tu capacidad para enfrentar problemas complejos con este cuestionario exigente.",
+  "preguntas": [
+    {
+      "id": "Q01",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Te tiran un problema jodido en el medio de un proyecto. ¿Cuál es tu primer movimiento para solucionarlo?",
+      "pregunta_original": "Te enfrentas a un problema complejo en un proyecto. ¿Cuál es tu primer instinto?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Lo desarmo en partes más manejables para llegar a la raíz del asunto.",
+          "texto_original": "Descomponerlo en partes más pequeñas y lógicas para encontrar la causa raíz."
+        },
+        {
+          "id": "B",
+          "texto": "Convoco a los involucrados a una reunión para escuchar sus ideas y generar soluciones en equipo.",
+          "texto_original": "Organizar una reunión con los involucrados para entender sus perspectivas y buscar una solución juntos."
+        },
+        {
+          "id": "C",
+          "texto": "Saco a relucir ideas nuevas y locas, aunque parezcan sacadas de un libro de ciencia ficción.",
+          "texto_original": "Imaginar varias soluciones completamente nuevas y creativas, aunque parezcan poco convencionales."
+        },
+        {
+          "id": "D",
+          "texto": "Analizo los datos que tengo para descubrir si hay algún patrón que explique el problema.",
+          "texto_original": "Analizar los datos disponibles para ver si revelan algún patrón o tendencia que explique el problema."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Cuando te enfrentás a un rompecabezas, ¿cuál es el que más te motiva a resolver?",
+      "pregunta_original": "¿Qué tipo de \"puzzle\" disfrutas más resolver?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Un sistema que está fallando y necesito desmenuzarlo para encontrar el error escondido.",
+          "texto_original": "Un sistema que no funciona y debes investigar capa por capa hasta encontrar el fallo oculto."
+        },
+        {
+          "id": "B",
+          "texto": "Investigar por qué un producto no está pegando con los usuarios y qué necesidad no está cubriendo.",
+          "texto_original": "Entender por qué un producto no está siendo adoptado por los usuarios y qué necesidad real no se está cubriendo."
+        },
+        {
+          "id": "C",
+          "texto": "Diseñar las reglas y mecánicas de un juego que sea divertido y retador a la vez.",
+          "texto_original": "Crear las reglas y mecánicas de un juego para que sea divertido y desafiante."
+        },
+        {
+          "id": "D",
+          "texto": "Descifrar un código o cazar una vulnerabilidad antes que alguien más lo haga.",
+          "texto_original": "Descifrar un código o encontrar una vulnerabilidad antes de que alguien más lo haga."
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Para vos, ¿cuál es el objetivo crucial de un código de software bien hecho?",
+      "pregunta_original": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "La elegancia y eficacia; resolver un problema complicado de la manera más limpia posible.",
+          "texto_original": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible."
+        },
+        {
+          "id": "B",
+          "texto": "La fiabilidad; que funcione al 100% en un sistema automatizado sin fallos.",
+          "texto_original": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle."
+        },
+        {
+          "id": "C",
+          "texto": "La interactividad; que proporcione una experiencia fluida y visualmente atractiva para el usuario.",
+          "texto_original": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable."
+        },
+        {
+          "id": "D",
+          "texto": "La capacidad de procesamiento; que pueda manejar y analizar grandes volúmenes de datos rápida y eficientemente.",
+          "texto_original": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-08T20:31:07.327313",
+  "tono_utilizado": "entrenador",
+  "preguntas_generadas": [
+    "Q01",
+    "Q02",
+    "Q03"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "El propósito de un buen código",
+  "descripcion": "Reflexiones sobre la esencia del código en el desarrollo de software.",
+  "preguntas": [
+    {
+      "id": "Q03",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Estás en la sala del taller de programación de tu universidad, rodeado de compañeros que comparten tu pasión por el desarrollo. La pizarra está llena de diagramas y líneas de código. En medio del bullicio, un profesor plantea la cuestión: \"¿Cuál es el objetivo final de un código de software bien escrito?\" ¿Cuál de estas ideas resuena más profundo en tu ser?",
+      "pregunta_original": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "\"Busco que sea elegante y eficiente, como un buen asado bien hecho; que resuelva un problema complejo de la forma más limpia posible.\"",
+          "texto_original": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible."
+        },
+        {
+          "id": "B",
+          "texto": "\"Quiero que sea fiable, como un buen tereré en un día caluroso; que se integre perfectamente en un sistema automatizado para que nunca falle.\"",
+          "texto_original": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle."
+        },
+        {
+          "id": "C",
+          "texto": "\"Deseo que sea interactivo, como una fiesta en la Costanera; que cree una experiencia de usuario fluida y visualmente agradable.\"",
+          "texto_original": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable."
+        },
+        {
+          "id": "D",
+          "texto": "\"Anhelo que tenga capacidad de procesamiento, como un asado que alimenta a toda la familia; que pueda manejar y analizar grandes cantidades de datos a alta velocidad.\"",
+          "texto_original": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Te encuentras en un espacio de co-working, rodeado de jóvenes emprendedores que sueñan con cambiar el mundo a través de la tecnología. En medio del entusiasmo, surge la pregunta: \"¿Qué es lo más importante para ti en el desarrollo de un nuevo producto?\" ¿Qué valoras por sobre todo?",
+      "pregunta_original": "En el desarrollo de un nuevo producto, ¿qué es lo más importante para ti?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "\"Priorizaría que la tecnología interna sea robusta y segura, como los cimientos de una casa bien construida en el barrio.\"",
+          "texto_original": "Que la tecnología interna sea robusta, segura y escalable."
+        },
+        {
+          "id": "B",
+          "texto": "\"Lo más vital para mí es que el producto resuelva una necesidad real y sea increíblemente fácil y agradable de usar, como un buen mbeju al desayuno.\"",
+          "texto_original": "Que el producto resuelva una necesidad real y sea increíblemente fácil y agradable de usar."
+        },
+        {
+          "id": "C",
+          "texto": "\"Entregar de forma rápida y continua al usuario, sin errores, es mi norte; como ese vendedor de la feria que siempre tiene lo que buscas.\"",
+          "texto_original": "Que se entregue de forma rápida y continua al usuario, sin errores en el proceso."
+        },
+        {
+          "id": "D",
+          "texto": "\"La estética me importa, así que quiero que la interfaz visual sea atractiva y funcione perfectamente en todos los dispositivos, como un mural en el centro de la ciudad que llama la atención.\"",
+          "texto_original": "Que la interfaz visual sea atractiva y funcione perfectamente en todos los dispositivos."
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Estás en una reunión con tu equipo de desarrollo, y alguien menciona que no entiende cómo usar una funcionalidad de tu producto. La conversación se detiene y todos te miran. ¿Qué es lo primero que pasa por tu mente en ese preciso momento?",
+      "pregunta_original": "Alguien te dice que no entiende cómo usar una funcionalidad de tu producto. ¿Qué piensas primero?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "\"Mi primera reacción es: 'Necesito entender qué parte del flujo no es intuitiva para él o ella. Así que voy a preguntarle más.'\"",
+          "texto_original": "\"Necesito entender qué parte del flujo no es intuitiva para él o ella. Voy a preguntarle más\"."
+        },
+        {
+          "id": "B",
+          "texto": "\"Pienso: 'Probablemente hay un error técnico. Así que replicaré sus pasos para encontrar el bug en el código.'\"",
+          "texto_original": "\"Probablemente hay un error técnico. Replicaré sus pasos para encontrar el bug en el código\"."
+        },
+        {
+          "id": "C",
+          "texto": "\"Considero que puede ser un caso de uso que no habíamos previsto. Entonces me pregunto: '¿Podría representar un riesgo para la seguridad?'\"",
+          "texto_original": "\"Es un caso de uso que no habíamos previsto. ¿Podría representar un riesgo para la seguridad?\"."
+        },
+        {
+          "id": "D",
+          "texto": "\"En mi mente, resuena la idea: 'Debemos asegurarnos de que el diseño y las instrucciones visuales sean lo más claras posible.'\"",
+          "texto_original": "\"Debemos asegurarnos de que el diseño y las instrucciones visuales sean lo más claras posible\"."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-08T20:58:54.495298",
+  "tono_utilizado": "filosofo",
+  "preguntas_generadas": [
+    "Q03",
+    "Q04",
+    "Q05"
+  ]
+}

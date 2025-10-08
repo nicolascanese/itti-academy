@@ -1,1 +1,0 @@
-"""finalizar nodo package."""

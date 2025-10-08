@@ -4,10 +4,7 @@ from typing import Any, Literal, Tuple, get_args
 
 from pydantic import BaseModel, Field
 
-from itti_academy.domain.value_objects.conversation import (
-    VALID_INTENTIONS,
-    VALID_INTENTIONS_DEMO,
-)
+from itti_academy.domain.value_objects.conversation import VALID_INTENTIONS
 
 
 def pintar_grafo(app: Any, pintar: bool = False) -> None:
@@ -68,37 +65,3 @@ else:
         },
     )
 
-
-intenciones_demo = VALID_INTENTIONS_DEMO.get("nodos")
-descripcion_demo = generar_bloque_intenciones(VALID_INTENTIONS_DEMO)
-
-if intenciones_demo:
-    IntencionUsuarioDemo = type(
-        "IntencionUsuarioDemo",
-        (BaseModel,),
-        {
-            "__annotations__": {"intencion": Literal[*(tuple(intenciones_demo))]},
-            "intencion": Field(
-                ...,
-                description=(
-                    "Intención detectada del usuario. Valores posibles: "
-                    + descripcion_demo
-                ),
-            ),
-        },
-    )
-else:
-    IntencionUsuarioDemo = type(
-        "IntencionUsuarioDemo",
-        (BaseModel,),
-        {
-            "__annotations__": {"intencion": str},
-            "intencion": Field(
-                ...,
-                description=(
-                    "Intención detectada del usuario. Valores posibles: "
-                    + descripcion_demo
-                ),
-            ),
-        },
-    )

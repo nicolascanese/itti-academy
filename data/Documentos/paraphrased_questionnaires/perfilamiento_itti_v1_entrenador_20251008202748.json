@@ -1,0 +1,98 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "Cuestionario de Perfilamiento en Tecnologías",
+  "descripcion": "Banco canónico de preguntas y opciones para el test vocacional de itti Academy.",
+  "preguntas": [
+    {
+      "id": "Q01",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Te topás con un problema complicado en un proyecto. ¿Cuál es tu primer movimiento?",
+      "pregunta_original": "Te enfrentas a un problema complejo en un proyecto. ¿Cuál es tu primer instinto?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Descomponerlo en partes más pequeñas y lógicas para hallar el fallo escondido.",
+          "texto_original": "Descomponerlo en partes más pequeñas y lógicas para encontrar la causa raíz."
+        },
+        {
+          "id": "B",
+          "texto": "Convocar a los involucrados para captar sus puntos de vista y buscar una solución en conjunto.",
+          "texto_original": "Organizar una reunión con los involucrados para entender sus perspectivas y buscar una solución juntos."
+        },
+        {
+          "id": "C",
+          "texto": "Idear varias soluciones creativas y nuevas, aunque parezcan poco convencionales.",
+          "texto_original": "Imaginar varias soluciones completamente nuevas y creativas, aunque parezcan poco convencionales."
+        },
+        {
+          "id": "D",
+          "texto": "Examinar los datos disponibles para descubrir patrones o tendencias que expliquen el problema.",
+          "texto_original": "Analizar los datos disponibles para ver si revelan algún patrón o tendencia que explique el problema."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "¿Qué tipo de rompecabezas te gusta más resolver?",
+      "pregunta_original": "¿Qué tipo de \"puzzle\" disfrutas más resolver?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Un sistema que no anda y tenés que investigar capa por capa hasta dar con el error oculto.",
+          "texto_original": "Un sistema que no funciona y debes investigar capa por capa hasta encontrar el fallo oculto."
+        },
+        {
+          "id": "B",
+          "texto": "Comprender por qué un producto no gusta a los usuarios y qué necesidad real no se está satisfaciendo.",
+          "texto_original": "Entender por qué un producto no está siendo adoptado por los usuarios y qué necesidad real no se está cubriendo."
+        },
+        {
+          "id": "C",
+          "texto": "Diseñar las reglas y mecánicas de un juego para que sea entretenido y desafiante.",
+          "texto_original": "Crear las reglas y mecánicas de un juego para que sea divertido y desafiante."
+        },
+        {
+          "id": "D",
+          "texto": "Descifrar un código o hallar una vulnerabilidad antes de que lo haga otro.",
+          "texto_original": "Descifrar un código o encontrar una vulnerabilidad antes de que alguien más lo haga."
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Para vos, ¿cuál es el objetivo final de un código de software bien hecho?",
+      "pregunta_original": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "La elegancia y la eficiencia; que solucione un problema complejo de la forma más limpia posible.",
+          "texto_original": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible."
+        },
+        {
+          "id": "B",
+          "texto": "La fiabilidad; que se integre sin problemas en un sistema automatizado para que nunca falle.",
+          "texto_original": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle."
+        },
+        {
+          "id": "C",
+          "texto": "La interactividad; que genere una experiencia de usuario fluida y visualmente atractiva.",
+          "texto_original": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable."
+        },
+        {
+          "id": "D",
+          "texto": "La capacidad de procesamiento; que pueda manejar y analizar grandes volúmenes de datos a gran velocidad.",
+          "texto_original": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-08T20:27:48.957130",
+  "tono_utilizado": "entrenador",
+  "preguntas_generadas": [
+    "Q01",
+    "Q02",
+    "Q03"
+  ]
+}

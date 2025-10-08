@@ -36,24 +36,14 @@ class MessageRole(Enum):
     SYSTEM = "system"
 
 
-VALID_INTENTIONS_DEMO = {
-    "nodos": ["onboarding", "maths"],
-    "descripcion": [
-        "El usuario desea hacer el onboarding del producto",
-        "El usuario desea realizar una operacion matematica",
-    ],
-}
-
-
 VALID_INTENTIONS = {
-    "nodos": ["welcome", "finish", "entrevistador", "analista", "fallback_answer", "demo"],
+    "nodos": ["welcome", "finish", "entrevistador", "analista", "fallback_answer"],
     "descripcion": [
         "Inicio de la conversacion o saludo. El usuario busca saludar, presentarse o recuperar el hilo inicial.",
         "El usuario desea terminar la sesion, cerrar la conversacion o darla por finalizada.",
         "Ingreso al flujo de entrevista vocacional para recopilar informacion del usuario.",
         "Analisis y recomendacion de carreras segun la informacion recopilada.",
         "El mensaje no expresa una intencion clara relacionada con productos/inversiones o esta fuera de dominio. Usar para redireccion o pedir clarificacion.",
-        "Prueba de que el flujo sirve y que entre al agente demo, haga la operacion y regrese al flujo principal.",
     ],
 }
 

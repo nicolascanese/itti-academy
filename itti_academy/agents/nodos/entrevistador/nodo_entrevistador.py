@@ -5,9 +5,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from langchain_core.prompts import ChatPromptTemplate
 from itti_academy.agents.nodos.base_nodo import NodoBase
-from itti_academy.agents.nodos.prompt_manager import load_prompt
 from itti_academy.domain.value_objects.agent_state import UserState, apply_state_defaults
 from itti_academy.infrastructure.config.settings import DATA_PATH
 
@@ -16,8 +14,10 @@ from itti_academy.infrastructure.config.settings import DATA_PATH
 class NodoEntrevistador(NodoBase):
     """Gestiona la entrevista vocacional apoyándose en un LLM."""
 
+    MAX_FOLLOWUP_TURNS = 3
+
     def __init__(self, llm_model: Any, questions_path: Optional[Path] = None) -> None:
-        super().__init__(nombre="entrevistador", prompt="entrevistador_agent", llm=llm_model)
+        super().__init__(nombre="entrevistador", prompt="prompt_entrevistador", llm=llm_model)
         data_root = Path(DATA_PATH)
         default_path = questions_path or data_root / "Documentos" / "preguntas_perfilamiento.json"
         self.questions: List[Dict[str, Any]] = self._load_questions(default_path)
@@ -34,7 +34,16 @@ class NodoEntrevistador(NodoBase):
         mensajes_previos: List[Dict[str, str]] = list(user_state.get("mensajes_previos") or [])
         conversation_history: List[Dict[str, Any]] = list(user_state.get("conversation_history") or [])
         puntuaciones: List[Dict[str, Any]] = list(user_state.get("puntuaciones_acumuladas") or [])
+        question_dialog: List[Dict[str, str]] = list(user_state.get("current_question_dialog") or [])
+        followup_turn = int(user_state.get("current_followup_turn") or 0)
+        collecting_details = bool(user_state.get("collecting_details") or False)
+        awaiting_score = bool(user_state.get("awaiting_score") or False)
+        need_next_question_flag = bool(user_state.get("need_next_question") or False)
         user_input = (user_state.get("input_usuario") or "").strip()
+
+        ready_for_analysis = bool(user_state.get("ready_for_analysis") or False)
+        summary_payload = user_state.get("interview_summary")
+        summary_path = user_state.get("interview_summary_path")
 
         if total_questions == 0:
             assistant_reply = "Por ahora no tengo preguntas configuradas. Gracias por tu tiempo."
@@ -45,32 +54,21 @@ class NodoEntrevistador(NodoBase):
                 "conversation_history": conversation_history,
                 "puntuaciones_acumuladas": puntuaciones,
                 "awaiting_score": False,
+                "collecting_details": False,
+                "current_followup_turn": 0,
+                "current_question_dialog": [],
                 "need_next_question": False,
                 "ready_for_analysis": True,
+                "interview_summary": summary_payload,
+                "interview_summary_path": summary_path,
                 "next_node": None,
             }
 
         current_index = int(user_state.get("current_question_index") or 0)
         current_index = max(0, min(current_index, total_questions))
 
-        awaiting_score = bool(user_state.get("awaiting_score"))
-        asked_count = max(0, current_index)
-        answered_count = len(conversation_history)
-        if not awaiting_score and user_input and asked_count > answered_count:
-            awaiting_score = True
-
-        evaluate_index = current_index - 1 if awaiting_score else None
-        question_to_evaluate = self._get_question(evaluate_index)
-        if awaiting_score and question_to_evaluate is None:
-            self.log("Awaiting score without a matching question. Resetting state.", level="warning")
-            awaiting_score = False
-            evaluate_index = None
-            question_to_evaluate = None
-
-        retry = awaiting_score and not user_input
-        next_question_payload = question_to_evaluate if retry else self._get_question(current_index)
-
-        if not awaiting_score and next_question_payload is None:
+        current_question = self._get_question(current_index)
+        if current_question is None:
             return self._finalizar_entrevista(
                 user_state,
                 mensajes_previos,
@@ -80,68 +78,173 @@ class NodoEntrevistador(NodoBase):
                 total_questions,
             )
 
-        llm_payload = self._build_llm_payload(
+        upcoming_question = self._get_question(current_index + 1)
+
+        existing_responses = self._extract_user_responses(question_dialog)
+        if len(existing_responses) > followup_turn:
+            followup_turn = len(existing_responses)
+        if question_dialog and not collecting_details:
+            collecting_details = True
+
+        stage: Optional[str] = None
+        if need_next_question_flag or not question_dialog:
+            stage = "start"
+            question_dialog = []
+            collecting_details = False
+        elif user_input and question_dialog:
+            stage = "followup"
+
+        if stage is None:
+            awaiting_score = collecting_details
+            return {
+                **user_state,
+                "mensajes_previos": mensajes_previos,
+                "conversation_history": conversation_history,
+                "puntuaciones_acumuladas": puntuaciones,
+                "current_question_index": current_index,
+                "awaiting_score": awaiting_score,
+                "collecting_details": collecting_details,
+                "current_followup_turn": followup_turn,
+                "current_question_dialog": question_dialog,
+                "need_next_question": False,
+                "ready_for_analysis": ready_for_analysis,
+                "interview_summary": summary_payload,
+                "interview_summary_path": summary_path,
+                "next_node": None,
+            }
+
+        if stage == "start":
+            payload = self._build_llm_payload(
+                mensajes_previos,
+                question_dialog,
+                "",
+                current_question,
+                upcoming_question,
+                collecting_details,
+                followup_turn,
+                stage,
+            )
+            llm_result = self._invoke_llm(payload, user_state)
+            assistant_reply = llm_result.get("assistant_reply") if isinstance(llm_result, dict) else None
+            sanitized_reply = self._sanitize_assistant_reply(
+                assistant_reply,
+                (current_question or {}).get("pregunta") if current_question else None,
+            )
+            mensajes_previos.append({"role": "assistant", "content": sanitized_reply})
+            question_dialog = [{"role": "assistant", "content": sanitized_reply}]
+            collecting_details = True
+            followup_turn = 0
+            awaiting_score = True
+            return {
+                **user_state,
+                "mensajes_previos": mensajes_previos,
+                "conversation_history": conversation_history,
+                "puntuaciones_acumuladas": puntuaciones,
+                "current_question_index": current_index,
+                "awaiting_score": awaiting_score,
+                "collecting_details": collecting_details,
+                "current_followup_turn": followup_turn,
+                "current_question_dialog": question_dialog,
+                "need_next_question": False,
+                "ready_for_analysis": ready_for_analysis,
+                "interview_summary": summary_payload,
+                "interview_summary_path": summary_path,
+                "next_node": None,
+            }
+
+        # stage == "followup"
+        if user_input:
+            question_dialog.append({"role": "user", "content": user_input})
+            existing_responses = self._extract_user_responses(question_dialog)
+            followup_turn = len(existing_responses)
+
+        payload = self._build_llm_payload(
             mensajes_previos,
+            question_dialog,
             user_input,
-            question_to_evaluate,
-            next_question_payload,
-            awaiting_score,
-            retry,
+            current_question,
+            upcoming_question,
+            True,
+            followup_turn,
+            stage,
         )
-        llm_result = self._invoke_llm(llm_payload, user_state)
+        llm_result = self._invoke_llm(payload, user_state)
         assistant_reply = llm_result.get("assistant_reply") if isinstance(llm_result, dict) else None
-        if not assistant_reply:
-            assistant_reply = self.get_fallback_response()
+        decision = (llm_result or {}).get("decision") if isinstance(llm_result, dict) else None
         raw_scores = llm_result.get("scores") if isinstance(llm_result, dict) else {}
         scores = raw_scores if isinstance(raw_scores, dict) else {}
-        scores = self._filter_scores(scores, question_to_evaluate)
+        scores = self._filter_scores(scores, current_question)
+
+        if decision not in ("ask_followup", "score"):
+            decision = "score" if scores else "ask_followup"
+        if decision == "ask_followup" and followup_turn >= self.MAX_FOLLOWUP_TURNS:
+            decision = "score"
 
         sanitized_reply = self._sanitize_assistant_reply(
             assistant_reply,
-            (next_question_payload or {}).get("pregunta") if next_question_payload else None,
+            (upcoming_question or {}).get("pregunta") if decision == "score" and upcoming_question else None,
         )
-
-        if awaiting_score and not retry and question_to_evaluate:
-            registro: Dict[str, Any] = {
-                "question_id": question_to_evaluate.get("id"),
-                "question": question_to_evaluate.get("pregunta"),
-                "user_answer": user_input,
-            }
-            if scores:
-                registro["scores"] = scores
-                puntuaciones.append(
-                    {
-                        "question_id": question_to_evaluate.get("id"),
-                        "scores": scores,
-                    }
-                )
-            else:
-                puntuaciones.append(
-                    {
-                        "question_id": question_to_evaluate.get("id"),
-                        "user_answer": user_input,
-                    }
-                )
-            conversation_history.append(registro)
-
         mensajes_previos.append({"role": "assistant", "content": sanitized_reply})
 
-        summary_payload = user_state.get("interview_summary")
-        summary_path = user_state.get("interview_summary_path")
+        if decision == "ask_followup":
+            question_dialog.append({"role": "assistant", "content": sanitized_reply})
+            collecting_details = True
+            awaiting_score = True
+            return {
+                **user_state,
+                "mensajes_previos": mensajes_previos,
+                "conversation_history": conversation_history,
+                "puntuaciones_acumuladas": puntuaciones,
+                "current_question_index": current_index,
+                "awaiting_score": awaiting_score,
+                "collecting_details": collecting_details,
+                "current_followup_turn": followup_turn,
+                "current_question_dialog": question_dialog,
+                "need_next_question": False,
+                "ready_for_analysis": ready_for_analysis,
+                "interview_summary": summary_payload,
+                "interview_summary_path": summary_path,
+                "next_node": None,
+            }
 
-        if retry:
-            new_current_index = max(0, current_index)
-            awaiting_score_after = True
+        dialog_record = list(question_dialog)
+        user_responses = self._extract_user_responses(dialog_record)
+        combined_response = self._combine_user_responses(user_responses)
+        registro: Dict[str, Any] = {
+            "question_id": current_question.get("id") if current_question else None,
+            "question": current_question.get("pregunta") if current_question else None,
+            "turns": dialog_record,
+            "user_responses": user_responses,
+        }
+        if combined_response:
+            registro["combined_user_response"] = combined_response
+        if sanitized_reply:
+            registro["closing_message"] = sanitized_reply
+        if scores:
+            registro["scores"] = scores
+        conversation_history.append(registro)
+
+        score_entry: Dict[str, Any] = {"question_id": current_question.get("id") if current_question else None}
+        if scores:
+            score_entry["scores"] = scores
+        if user_responses:
+            score_entry["user_responses"] = user_responses
+        if combined_response:
+            score_entry["combined_user_response"] = combined_response
+        puntuaciones.append(score_entry)
+
+        next_index = current_index + 1
+        followup_turn = 0
+        if next_index < total_questions:
+            current_index = next_index
+            question_dialog = [{"role": "assistant", "content": sanitized_reply}]
+            collecting_details = True
+            awaiting_score = True
+            ready_for_analysis = False
         else:
-            if next_question_payload is not None:
-                new_current_index = min(current_index + 1, total_questions)
-                awaiting_score_after = True
-            else:
-                new_current_index = current_index
-                awaiting_score_after = False
-
-        ready_for_analysis = bool(user_state.get("ready_for_analysis") or False)
-        if not awaiting_score_after and not retry:
+            question_dialog = []
+            collecting_details = False
+            awaiting_score = False
             ready_for_analysis = True
             if summary_payload is None:
                 summary_payload = self._build_summary_payload(
@@ -157,9 +260,12 @@ class NodoEntrevistador(NodoBase):
             "mensajes_previos": mensajes_previos,
             "conversation_history": conversation_history,
             "puntuaciones_acumuladas": puntuaciones,
-            "current_question_index": new_current_index,
-            "awaiting_score": awaiting_score_after,
-            "need_next_question": retry,
+            "current_question_index": current_index,
+            "awaiting_score": awaiting_score,
+            "collecting_details": collecting_details,
+            "current_followup_turn": followup_turn,
+            "current_question_dialog": question_dialog,
+            "need_next_question": False,
             "ready_for_analysis": ready_for_analysis,
             "interview_summary": summary_payload,
             "interview_summary_path": summary_path,
@@ -200,6 +306,9 @@ class NodoEntrevistador(NodoBase):
             "puntuaciones_acumuladas": puntuaciones,
             "current_question_index": current_index,
             "awaiting_score": False,
+            "collecting_details": False,
+            "current_followup_turn": 0,
+            "current_question_dialog": [],
             "need_next_question": False,
             "ready_for_analysis": True,
             "interview_summary": summary_payload,
@@ -254,62 +363,77 @@ class NodoEntrevistador(NodoBase):
     # ------------------------------------------------------------------
     # Interacción con el LLM
     # ------------------------------------------------------------------
-    def _sanitize_assistant_reply(self, reply: str, fallback_question: Optional[str]) -> str:
+    def _sanitize_assistant_reply(
+        self,
+        reply: Optional[str],
+        fallback_question: Optional[str] = None,
+    ) -> str:
         if not reply:
-            return self.get_fallback_response()
+            return fallback_question or self.get_fallback_response()
         cleaned = reply.strip()
-        if 'scores' in cleaned.lower():
-            cleaned = 'Genial! Necesito un poquito mas de info para ayudarte mejor.'
+        if cleaned.startswith("```"):
+            cleaned = cleaned.strip("`")
+            if cleaned.lower().startswith("json"):
+                cleaned = cleaned[4:].lstrip()
+        lowered = cleaned.lower()
+        if "scores" in lowered:
+            cleaned = cleaned.replace("scores", "").strip()
         if fallback_question and fallback_question not in cleaned:
-            cleaned = f"{cleaned}\n\n{fallback_question}"
-        return cleaned
+            cleaned = f"{cleaned}\n\n{fallback_question}" if cleaned else fallback_question
+        return cleaned or (fallback_question or self.get_fallback_response())
 
     def _build_llm_payload(
         self,
         mensajes_previos: List[Dict[str, str]],
+        question_dialog: List[Dict[str, str]],
         user_input: str,
-        question_to_evaluate: Optional[Dict[str, Any]],
+        current_question: Optional[Dict[str, Any]],
         next_question: Optional[Dict[str, Any]],
-        awaiting_score: bool,
-        retry: bool,
+        collecting_details: bool,
+        followup_turn: int,
+        stage: str,
     ) -> Dict[str, Any]:
         recent_messages = mensajes_previos[-6:]
-        tags = list((question_to_evaluate or {}).get("tags_a_evaluar") or [])
+        user_turns = self._extract_user_responses(question_dialog)
         return {
             "estado": {
-                "awaiting_score": awaiting_score,
-                "retry": retry,
+                "stage": stage,
+                "collecting_details": collecting_details,
+                "followup_turn": followup_turn,
+                "max_followup_turns": self.MAX_FOLLOWUP_TURNS,
+                "has_user_input": bool(user_input),
             },
-            "respuesta_usuario_actual": user_input,
-            "pregunta_respondida": self._question_payload(question_to_evaluate),
+            "pregunta_actual": self._question_payload(current_question),
             "proxima_pregunta": self._question_payload(next_question),
-            "tags_a_evaluar": tags,
+            "historial_detalle": question_dialog,
+            "respuestas_usuario_previas": user_turns,
+            "respuesta_usuario_actual": user_input,
+            "tags_a_evaluar": list((current_question or {}).get("tags_a_evaluar") or []),
             "mensajes_previos": recent_messages,
         }
 
-    def _invoke_llm(self, base_state: UserState, payload: Dict[str, Any]) -> Dict[str, Any]:
+    def _invoke_llm(self, payload: Dict[str, Any], base_state: UserState) -> Dict[str, Any]:
         if self.llm is None:
             raise ValueError("LLM model is None in NodoEntrevistador")
 
         instrucciones = (
             "Analiza el payload JSON que se muestra a continuacion. "
-            "Responde en tono cercano paraguayo y devuelve unicamente un JSON con los campos "
-            "`assistant_reply` y `scores`. Usa `proxima_pregunta` para formular la siguiente pregunta "
-            "cuando exista y, si `estado.retry` es verdadero, vuelve a pedir la misma informacion. "
-            "Para cada tag de `pregunta_respondida.tags_a_evaluar` asigna un puntaje entre 1 y 10, "
-            "usando valores bajos cuando falte evidencia. Si no hay pregunta para evaluar devuelve "
-            "un objeto vacio en `scores`."
+            "Responde en tono cercano paraguayo y devuelve unicamente un JSON con los campos `assistant_reply`, `decision` y `scores`. "
+            "`decision` debe ser `ask_followup` cuando quieras pedir mas detalles o `score` cuando ya puedas calificar. "
+            "Incluye `scores` solo si `decision` es `score`; en ese caso genera un objeto con los tags solicitados y valores entre 1 y 10. "
+            "Respeta el maximo de repreguntas indicado en `estado.max_followup_turns` y usa `estado.stage` para saber si debes formular la primera pregunta (`start`) o continuar profundizando (`followup`). "
+            "Apoyate en `historial_detalle`, `respuestas_usuario_previas` y `respuesta_usuario_actual` para mantener el contexto. "
+            "Nunca menciones la palabra scores ni reveles los valores numericos al usuario. "
+            "Si `decision` es `score` y existe `proxima_pregunta`, agradece la informacion reunida y al final del mensaje formula textualmente `proxima_pregunta.pregunta`."
         )
 
         prompt = f"{instrucciones}\n\nPAYLOAD:\n{json.dumps(payload, ensure_ascii=False, indent=2)}"
 
-        # Reutilizamos la lógica del repositorio original: mismo estado con nuevo input
         exec_state: Dict[str, Any] = {**base_state, "input_usuario": prompt}
         mensajes_previos = exec_state.get("mensajes_previos") or []
         if isinstance(mensajes_previos, list):
             mensajes_previos.append({"role": "assistant", "content": prompt})
 
-        # Invocamos el LLM (maneja ambos casos: con .invoke o llamable directo)
         if hasattr(self.llm, "invoke"):
             raw_response = self.llm.invoke(prompt)
         else:
@@ -364,6 +488,21 @@ class NodoEntrevistador(NodoBase):
     # ------------------------------------------------------------------
     # Utilitarios
     # ------------------------------------------------------------------
+    def _extract_user_responses(self, dialog: List[Dict[str, str]]) -> List[str]:
+        responses: List[str] = []
+        for turn in dialog:
+            if turn.get("role") != "user":
+                continue
+            content = (turn.get("content") or "").strip()
+            if content:
+                responses.append(content)
+        return responses
+
+    def _combine_user_responses(self, responses: List[str]) -> str:
+        if not responses:
+            return ""
+        return " ".join(responses).strip()
+
     def _filter_scores(
         self,
         scores_data: Any,

@@ -1,0 +1,98 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "Explorando tus Intereses en Tecnología",
+  "descripcion": "Un viaje para descubrir tus pasiones y habilidades en el ámbito tecnológico.",
+  "preguntas": [
+    {
+      "id": "Q15",
+      "dimension": "vision_estrategica_negocio",
+      "pregunta": "Imaginá que estás en un café de Asunción, disfrutando de un buen tereré y hablando con amigos sobre el futuro de un nuevo producto tecnológico. De los siguientes aspectos, ¿cuál te parece más interesante para explorar?",
+      "pregunta_original": "¿Qué te parece más interesante?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Te imaginás liderando una conversación, analizando cómo los competidores están cambiando el mercado y definiendo la dirección de un producto para el próximo año.",
+          "texto_original": "Entender el mercado y la competencia para definir la dirección de un producto a largo plazo."
+        },
+        {
+          "id": "B",
+          "texto": "Sentís la emoción de diseñar un sistema técnico que no solo resuelva problemas actuales, sino que pueda crecer y adaptarse a las necesidades futuras de los usuarios.",
+          "texto_original": "Diseñar una arquitectura técnica que no solo resuelva el problema de hoy, sino que pueda escalar masivamente en el futuro."
+        },
+        {
+          "id": "C",
+          "texto": "Te visualizás investigando las últimas novedades tecnológicas, descubriendo herramientas que podrían revolucionar la forma en que trabajamos y vivimos.",
+          "texto_original": "Estar en la frontera de la tecnología, investigando nuevas capacidades que podrían transformar cómo hacemos las cosas."
+        },
+        {
+          "id": "D",
+          "texto": "Pensás en la importancia de crear medidas que resguarden la información más valiosa de tu empresa, asegurándote de que nada se pierda ante posibles amenazas.",
+          "texto_original": "Crear un plan de defensa y seguridad que proteja los activos más importantes de la empresa."
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "dimension": "vision_estrategica_negocio",
+      "pregunta": "Mientras saboreás un delicioso mbejú en la mañana, te pones a pensar en el futuro de la tecnología. ¿Qué aspecto te genera más curiosidad?",
+      "pregunta_original": "Cuando piensas en el futuro de la tecnología, ¿qué te genera más curiosidad?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Te intriga cómo las empresas se adaptarán a un mundo donde todo está en la nube, dejando atrás estructuras tradicionales.",
+          "texto_original": "Cómo las empresas se adaptarán a infraestructuras 100% en la nube y descentralizadas."
+        },
+        {
+          "id": "B",
+          "texto": "Sentís que el potencial de la inteligencia artificial puede rediseñar industrias enteras y crearte nuevas oportunidades, y eso te emociona.",
+          "texto_original": "El potencial de la IA para cambiar industrias enteras y crear nuevos productos."
+        },
+        {
+          "id": "C",
+          "texto": "Pensás en cómo las nuevas tecnologías, como la realidad virtual y aumentada, transformarán nuestra relación con el mundo digital.",
+          "texto_original": "Cómo evolucionará la relación entre humanos y tecnología a través de nuevas interfaces (VR, AR, etc.)."
+        },
+        {
+          "id": "D",
+          "texto": "Te preocupa qué nuevas amenazas digitales surgirán y cómo lograremos protegernos de ellas en este entorno tan cambiante.",
+          "texto_original": "Cuáles serán las próximas grandes amenazas digitales y cómo nos defenderemos de ellas."
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "Imaginate en un espacio de coworking en el centro de Ciudad del Este, rodeado de otros jóvenes talentosos. ¿Cómo sería tu entorno de trabajo ideal?",
+      "pregunta_original": "Describe tu entorno de trabajo ideal.",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Querrías estar rodeado de pantallas llenas de datos y gráficos, experimentando con algoritmos y poniendo a prueba tus propias hipótesis.",
+          "texto_original": "Uno donde puedo sumergirme en datos y algoritmos, experimentando y probando hipótesis."
+        },
+        {
+          "id": "B",
+          "texto": "Te gustaría que fuera un lugar vibrante, donde puedas interactuar en tiempo real con usuarios, desarrolladores y otros interesados.",
+          "texto_original": "Uno muy dinámico, hablando constantemente con usuarios, desarrolladores y stakeholders del negocio."
+        },
+        {
+          "id": "C",
+          "texto": "Anhelarías un espacio donde la creatividad y la programación se unan, viendo resultados visuales inmediatos de tu trabajo.",
+          "texto_original": "Uno donde puedo combinar código y creatividad, viendo los resultados visuales de mi trabajo de forma inmediata."
+        },
+        {
+          "id": "D",
+          "texto": "Preferirías un lugar tranquilo, donde puedas concentrarte en resolver problemas complejos sin interrupciones constantes.",
+          "texto_original": "Uno donde puedo enfocarme en resolver problemas lógicos complejos sin muchas interrupciones."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-08T21:12:15.524648",
+  "tono_utilizado": "protector",
+  "preguntas_generadas": [
+    "Q15",
+    "Q16",
+    "Q19"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "Cuestionario de Perfilamiento en Tecnologías",
+  "descripcion": "Banco canónico de preguntas y opciones para el test vocacional de itti Academy.",
+  "preguntas": [
+    {
+      "id": "Q05",
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Imagina que estás trabajando en un nuevo software revolucionario y un amigo te dice que no entiende cómo usar una función clave. ¿Qué es lo primero que te pasa por la cabeza?",
+      "pregunta_original": "Alguien te dice que no entiende cómo usar una funcionalidad de tu producto. ¿Qué piensas primero?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "\"Necesito descubrir qué parte de la experiencia no le resulta clara. Me voy a sentar con él y hacerle más preguntas para entender su perspectiva.\"",
+          "texto_original": "\"Necesito entender qué parte del flujo no es intuitiva para él o ella. Voy a preguntarle más\"."
+        },
+        {
+          "id": "B",
+          "texto": "\"Debe ser un problema técnico. Voy a replicar sus acciones para ver si encuentro un fallo en el sistema que lo esté complicando.\"",
+          "texto_original": "\"Probablemente hay un error técnico. Replicaré sus pasos para encontrar el bug en el código\"."
+        },
+        {
+          "id": "C",
+          "texto": "\"Esto podría ser un uso que no habíamos anticipado. ¿Hay alguna posibilidad de que esto afecte la seguridad del producto?\"",
+          "texto_original": "\"Es un caso de uso que no habíamos previsto. ¿Podría representar un riesgo para la seguridad?\"."
+        },
+        {
+          "id": "D",
+          "texto": "\"Debemos enfocarnos en que el diseño y las indicaciones visuales sean lo más fáciles de seguir posible para que nadie se quede atrás.\"",
+          "texto_original": "\"Debemos asegurarnos de que el diseño y las instrucciones visuales sean lo más claras posible\"."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-08T20:37:35.483428",
+  "tono_utilizado": "innovador",
+  "preguntas_generadas": [
+    "Q05"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "Cuestionario de Perfilamiento en Tecnologías",
+  "descripcion": "Banco canónico de preguntas y opciones para el test vocacional de itti Academy.",
+  "preguntas": [
+    {
+      "id": "Q01",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Imagina que estás trabajando en un proyecto escolar y te das cuenta de que el grupo no está avanzando. ¿Cuál sería tu primer movimiento para resolver esta situación?",
+      "pregunta_original": "Te enfrentas a un problema complejo en un proyecto. ¿Cuál es tu primer instinto?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Dividir el proyecto en partes más pequeñas para identificar qué componente está causando el estancamiento.",
+          "texto_original": "Descomponerlo en partes más pequeñas y lógicas para encontrar la causa raíz."
+        },
+        {
+          "id": "B",
+          "texto": "Convocar una reunión con todos los integrantes para escuchar sus opiniones y encontrar una solución colaborativa.",
+          "texto_original": "Organizar una reunión con los involucrados para entender sus perspectivas y buscar una solución juntos."
+        },
+        {
+          "id": "C",
+          "texto": "Sugerir ideas innovadoras y poco convencionales, como un enfoque totalmente diferente al del proyecto.",
+          "texto_original": "Imaginar varias soluciones completamente nuevas y creativas, aunque parezcan poco convencionales."
+        },
+        {
+          "id": "D",
+          "texto": "Revisar los datos o comentarios que recibieron sobre el proyecto para encontrar patrones que expliquen el problema.",
+          "texto_original": "Analizar los datos disponibles para ver si revelan algún patrón o tendencia que explique el problema."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Te encuentras en una competencia de programación y uno de los desafíos es que un software no tiene la aceptación esperada por los usuarios. ¿Cuál sería tu enfoque para resolver este enigma?",
+      "pregunta_original": "¿Qué tipo de \"puzzle\" disfrutas más resolver?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Investigar el sistema del software, capa por capa, para detectar el fallo que impide su correcto uso.",
+          "texto_original": "Un sistema que no funciona y debes investigar capa por capa hasta encontrar el fallo oculto."
+        },
+        {
+          "id": "B",
+          "texto": "Analizar por qué los usuarios no eligen el producto y qué necesidades reales no está satisfaciendo.",
+          "texto_original": "Entender por qué un producto no está siendo adoptado por los usuarios y qué necesidad real no se está cubriendo."
+        },
+        {
+          "id": "C",
+          "texto": "Diseñar nuevas mecánicas de juego que puedan hacer el software más atractivo y disfrutable.",
+          "texto_original": "Crear las reglas y mecánicas de un juego para que sea divertido y desafiante."
+        },
+        {
+          "id": "D",
+          "texto": "Buscar vulnerabilidades en el código o problemas previos que otros no hayan detectado.",
+          "texto_original": "Descifrar un código o encontrar una vulnerabilidad antes de que alguien más lo haga."
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Durante tus estudios de programación, reflexionas sobre el propósito de un código bien estructurado. ¿Cuál consideras que es su objetivo principal?",
+      "pregunta_original": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Lograr elegancia y eficiencia, resolviendo un problema complicado de la forma más clara y simple.",
+          "texto_original": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible."
+        },
+        {
+          "id": "B",
+          "texto": "Ser fiable, integrándose a la perfección en sistemas automatizados para garantizar que funcione sin fallos.",
+          "texto_original": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle."
+        },
+        {
+          "id": "C",
+          "texto": "Ofrecer interactividad, creando una experiencia de usuario fluida y visualmente atractiva.",
+          "texto_original": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable."
+        },
+        {
+          "id": "D",
+          "texto": "Capaz de procesar y analizar grandes volúmenes de datos rápidamente sin perder rendimiento.",
+          "texto_original": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-08T20:35:26.908217",
+  "tono_utilizado": "estratega",
+  "preguntas_generadas": [
+    "Q01",
+    "Q02",
+    "Q03"
+  ]
+}

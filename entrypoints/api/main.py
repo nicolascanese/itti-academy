@@ -1,8 +1,9 @@
 ﻿"""Módulo principal de la API para el Agente Conversacional."""
 
+import codecs
 from typing import Dict
 
-from fastapi import Depends, FastAPI, HTTPException
+from fastapi import Depends, FastAPI, HTTPException, Request
 
 from itti_academy.application.ports.input.agent_input_port import AgentInputPort
 from itti_academy.application.use_cases.invoke_agent import InvokeAgentUseCase
@@ -15,6 +16,25 @@ app = FastAPI(
     description="API para interactuar con el agente de IA conversacional.",
     version="1.0.0",
 )
+
+
+@app.middleware("http")
+async def strip_bom_middleware(request: Request, call_next):
+    """Remueve un BOM UTF-8 de cuerpos JSON antes de que FastAPI los procese."""
+
+    content_type = request.headers.get("content-type", "")
+    if "application/json" in content_type.lower():
+        body = await request.body()
+        if body.startswith(codecs.BOM_UTF8):
+            clean_body = body[len(codecs.BOM_UTF8) :]
+
+            async def receive():
+                return {"type": "http.request", "body": clean_body, "more_body": False}
+
+            request._body = clean_body  # type: ignore[attr-defined]
+            request._receive = receive  # type: ignore[attr-defined]
+    response = await call_next(request)
+    return response
 
 
 # Dependencia para obtener el caso de uso

@@ -120,7 +120,7 @@ class NodoPreguntasRespuestas(NodoBase):
             raise FileNotFoundError(
                 f"No se encontro el banco de preguntas en {path.resolve()}"
             )
-        with path.open("r", encoding="utf-8") as handle:
+        with path.open("r", encoding="utf-8-sig") as handle:
             raw = json.load(handle)
 
         if "preguntas" in raw:
@@ -139,7 +139,7 @@ class NodoPreguntasRespuestas(NodoBase):
         if not path.exists():
             self.log(f"Archivo de tonos no encontrado en {path}", level="warning")
             return {}
-        with path.open("r", encoding="utf-8") as handle:
+        with path.open("r", encoding="utf-8-sig") as handle:
             data = json.load(handle)
         personas = data.get("personas_entrevistador")
         if not isinstance(personas, list):
@@ -179,8 +179,6 @@ class NodoPreguntasRespuestas(NodoBase):
             if id_cuestionario in (self.dataset.get("id_cuestionario"), "default"):
                 return {
                     "id_cuestionario": self.dataset.get("id_cuestionario", "default"),
-                    "titulo": self.dataset.get("titulo"),
-                    "descripcion": self.dataset.get("descripcion"),
                     "preguntas": list(self.dataset.get("preguntas") or []),
                 }
             return None
@@ -194,8 +192,6 @@ class NodoPreguntasRespuestas(NodoBase):
                 if candidate_id and str(candidate_id) == id_cuestionario:
                     return {
                         "id_cuestionario": str(candidate_id),
-                        "titulo": item.get("titulo"),
-                        "descripcion": item.get("descripcion"),
                         "preguntas": list(item.get("preguntas") or []),
                     }
         return None
@@ -262,8 +258,6 @@ class NodoPreguntasRespuestas(NodoBase):
 
         return template.format(
             id_cuestionario=cuestionario.get("id_cuestionario", ""),
-            titulo=cuestionario.get("titulo", ""),
-            descripcion=cuestionario.get("descripcion", ""),
             tono_nombre=tono_info.get("nombre", ""),
             tono_instrucciones=tono_info.get("instrucciones", ""),
             tono_ejemplo=tono_info.get("ejemplo", ""),
@@ -378,8 +372,6 @@ class NodoPreguntasRespuestas(NodoBase):
 
         return {
             "id_cuestionario": parsed.get("id_cuestionario") or cuestionario.get("id_cuestionario"),
-            "titulo": parsed.get("titulo") or cuestionario.get("titulo"),
-            "descripcion": parsed.get("descripcion") or cuestionario.get("descripcion"),
             "preguntas": preguntas_resultado,
         }
 
@@ -397,6 +389,6 @@ class NodoPreguntasRespuestas(NodoBase):
         timestamp = datetime.utcnow().strftime("%Y%m%d%H%M%S")
         filename = f"{safe_id}_{safe_tono}_{timestamp}.json"
         path = self.output_dir / filename
-        with path.open("w", encoding="utf-8") as handle:
+        with path.open("w", encoding="utf-8-sig") as handle:
             json.dump(payload, handle, ensure_ascii=False, indent=2)
         return str(path.resolve())

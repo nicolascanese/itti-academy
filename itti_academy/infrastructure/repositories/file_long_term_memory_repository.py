@@ -30,7 +30,7 @@ class FileLongTermMemoryRepository(LongTermMemoryRepository):
         timestamp = datetime.now().strftime("%Y%m%d")
         filename = f"{user_id}_{timestamp}{session_id}.json"
         path = self.base_dir / filename
-        with path.open("w", encoding="utf-8") as handle:
+        with path.open("w", encoding="utf-8-sig") as handle:
             json.dump(record, handle, ensure_ascii=False, indent=2)
         return str(path)
 
@@ -38,7 +38,7 @@ class FileLongTermMemoryRepository(LongTermMemoryRepository):
         result: List[Dict] = []
         for file_path in self._user_files(user_id):
             try:
-                with file_path.open("r", encoding="utf-8") as handle:
+                with file_path.open("r", encoding="utf-8-sig") as handle:
                     result.append(json.load(handle))
             except Exception:
                 continue

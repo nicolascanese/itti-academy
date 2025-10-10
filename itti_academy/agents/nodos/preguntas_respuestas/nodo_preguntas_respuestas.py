@@ -365,7 +365,6 @@ class NodoPreguntasRespuestas(NodoBase):
                     "id": pregunta_id,
                     "dimension": pregunta_origen.get("dimension"),
                     "pregunta": texto.strip(),
-                    "pregunta_original": pregunta_origen.get("pregunta"),
                     "respuestas": respuestas_finales,
                 }
             )

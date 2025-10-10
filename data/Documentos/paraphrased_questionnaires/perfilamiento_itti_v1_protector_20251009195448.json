@@ -1,0 +1,98 @@
+{
+  "id_cuestionario": "perfilamiento_itti_v1",
+  "titulo": "Cuestionario de Perfilamiento en Tecnologías",
+  "descripcion": "Banco canónico de preguntas y opciones para el test vocacional de itti Academy.",
+  "preguntas": [
+    {
+      "id": "Q15",
+      "dimension": "vision_estrategica_negocio",
+      "pregunta": "Imaginá que estás en la Costanera, mirando el río y pensando en el futuro de un nuevo producto. ¿Qué te parece más interesante?",
+      "pregunta_original": "¿Qué te parece más interesante?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Estás analizando gráficos en tu laptop, pensando en cómo definir la dirección de un producto a largo plazo.",
+          "texto_original": "Entender el mercado y la competencia para definir la dirección de un producto a largo plazo."
+        },
+        {
+          "id": "B",
+          "texto": "Te imaginás diseñando una arquitectura técnica que sea capaz de crecer y adaptarse con el tiempo.",
+          "texto_original": "Diseñar una arquitectura técnica que no solo resuelva el problema de hoy, sino que pueda escalar masivamente en el futuro."
+        },
+        {
+          "id": "C",
+          "texto": "Te entusiasma la idea de investigar nuevas tecnologías que podrían cambiar la forma en que vivimos.",
+          "texto_original": "Estar en la frontera de la tecnología, investigando nuevas capacidades que podrían transformar cómo hacemos las cosas."
+        },
+        {
+          "id": "D",
+          "texto": "Visualizás un plan de defensa que proteja los activos más importantes de una empresa.",
+          "texto_original": "Crear un plan de defensa y seguridad que proteja los activos más importantes de la empresa."
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "dimension": "vision_estrategica_negocio",
+      "pregunta": "Mientras tomás tereré con amigos, surgen ideas sobre el futuro de la tecnología. ¿Qué te genera más curiosidad?",
+      "pregunta_original": "Cuando piensas en el futuro de la tecnología, ¿qué te genera más curiosidad?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Te preguntás cómo las empresas se adaptarán a un mundo totalmente en la nube.",
+          "texto_original": "Cómo las empresas se adaptarán a infraestructuras 100% en la nube y descentralizadas."
+        },
+        {
+          "id": "B",
+          "texto": "Te emociona pensar en el potencial de la IA para revolucionar industrias enteras.",
+          "texto_original": "El potencial de la IA para cambiar industrias enteras y crear nuevos productos."
+        },
+        {
+          "id": "C",
+          "texto": "Te intrigás sobre cómo cambiará la relación entre humanos y tecnología con nuevas interfaces.",
+          "texto_original": "Cómo evolucionará la relación entre humanos y tecnología a través de nuevas interfaces (VR, AR, etc.)."
+        },
+        {
+          "id": "D",
+          "texto": "Te preocupa cuáles serán las próximas amenazas digitales y cómo podremos protegernos.",
+          "texto_original": "Cuáles serán las próximas grandes amenazas digitales y cómo nos defenderemos de ellas."
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "Te encontrás en un café, rodeado de ruido y conversaciones. Describe tu entorno de trabajo ideal.",
+      "pregunta_original": "Describe tu entorno de trabajo ideal.",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Imaginás un lugar donde puedas sumergirte en datos y algoritmos, probando hipótesis.",
+          "texto_original": "Uno donde puedo sumergirme en datos y algoritmos, experimentando y probando hipótesis."
+        },
+        {
+          "id": "B",
+          "texto": "Te gustaría un ambiente dinámico, hablando con usuarios y desarrolladores constantemente.",
+          "texto_original": "Uno muy dinámico, hablando constantemente con usuarios, desarrolladores y stakeholders del negocio."
+        },
+        {
+          "id": "C",
+          "texto": "Anhelás un espacio donde podés combinar código y creatividad, viendo resultados visuales.",
+          "texto_original": "Uno donde puedo combinar código y creatividad, viendo los resultados visuales de mi trabajo de forma inmediata."
+        },
+        {
+          "id": "D",
+          "texto": "Preferís un entorno donde podés resolver problemas lógicos sin interrupciones.",
+          "texto_original": "Uno donde puedo enfocarme en resolver problemas lógicos complejos sin muchas interrupciones."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-09T19:54:48.155999",
+  "tono_utilizado": "protector",
+  "preguntas_generadas": [
+    "Q15",
+    "Q16",
+    "Q19"
+  ]
+}

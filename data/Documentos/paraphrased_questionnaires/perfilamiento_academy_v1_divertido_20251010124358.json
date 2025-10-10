@@ -1,0 +1,591 @@
+{
+  "id_cuestionario": "perfilamiento_academy_v1",
+  "titulo": "Cuestionario de Perfilamiento en Tecnologías",
+  "descripcion": "Un recorrido para descubrir tu estilo y habilidades en el mundo tech.",
+  "preguntas": [
+    {
+      "id": "Q01",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Estás en una especie de hackathon en la Costanera, rodeado de amigos, tomando tereré y de repente, surge un problema en tu proyecto: algo no funciona como debería. Pero, en vez de entrar en pánico, te pones a pensar. ¿Cuál es tu primer instinto?",
+      "pregunta_original": "Te enfrentas a un problema complejo en un proyecto. ¿Cuál es tu primer instinto?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Descomponer el problema en partes más pequeñas, como pelar una chipa hasta encontrar la parte deliciosa.",
+          "texto_original": "Descomponerlo en partes más pequeñas y lógicas para encontrar la causa raíz."
+        },
+        {
+          "id": "B",
+          "texto": "Llamar a tus amigos a una ronda de charla para ver qué piensan, como si fuera una sesión de tereré.",
+          "texto_original": "Organizar una reunión con los involucrados para entender sus perspectivas y buscar una solución juntos."
+        },
+        {
+          "id": "C",
+          "texto": "Empezar a idear soluciones locas, como crear una app para que los ñandúes también puedan usarla.",
+          "texto_original": "Imaginar varias soluciones completamente nuevas y creativas, aunque parezcan poco convencionales."
+        },
+        {
+          "id": "D",
+          "texto": "Revisar los datos disponibles, como un detective buscando la huella del mbejú.",
+          "texto_original": "Analizar los datos disponibles para ver si revelan algún patrón o tendencia que explique el problema."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Imaginá que tenés un rompecabezas complicado frente a vos, como el de ese juego que nunca lograste terminar. ¿Qué tipo de puzzle te entusiasma más resolver?",
+      "pregunta_original": "¿Qué tipo de \"puzzle\" disfrutas más resolver?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Un sistema que no funciona, como un parlante mudo en una fiesta que necesita tu toque.",
+          "texto_original": "Un sistema que no funciona y debes investigar capa por capa hasta encontrar el fallo oculto."
+        },
+        {
+          "id": "B",
+          "texto": "Descubrir por qué la gente no usa tu app, como cuando pones a prueba una nueva receta de chipa.",
+          "texto_original": "Entender por qué un producto no está siendo adoptado por los usuarios y qué necesidad real no se está cubriendo."
+        },
+        {
+          "id": "C",
+          "texto": "Crear las reglas de un juego que sea tan divertido como un partido de cachiporreo.",
+          "texto_original": "Crear las reglas y mecánicas de un juego para que sea divertido y desafiante."
+        },
+        {
+          "id": "D",
+          "texto": "Descifrar un código, porque siempre es más divertido que resolver un jeroglífico en el diario.",
+          "texto_original": "Descifrar un código o encontrar una vulnerabilidad antes de que alguien más lo haga."
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "En una conversación matutina tomando mate en el parque Ñu Guasu, te preguntan: ¿cuál crees que es el objetivo final de escribir un código de software bien hecho?",
+      "pregunta_original": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Que sea elegante y eficiente, como el mejor asado, donde cada bocado cuenta.",
+          "texto_original": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible."
+        },
+        {
+          "id": "B",
+          "texto": "Que sea fiable, como el tereré que nunca se enfría en la sombra.",
+          "texto_original": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle."
+        },
+        {
+          "id": "C",
+          "texto": "Crear una experiencia visual tan suave como la música de una guitarra en un fogón.",
+          "texto_original": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable."
+        },
+        {
+          "id": "D",
+          "texto": "Que pueda procesar datos tan rápido que te dé tiempo para comer más mbejú.",
+          "texto_original": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Te encontrás en una reunión de brainstorming en un café de Asunción. Cuando se trata de desarrollar un nuevo producto, ¿qué es lo más importante para vos?",
+      "pregunta_original": "En el desarrollo de un nuevo producto, ¿qué es lo más importante para ti?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Que la tecnología sea robusta, como la estructura de una buena comida casera.",
+          "texto_original": "Que la tecnología interna sea robusta, segura y escalable."
+        },
+        {
+          "id": "B",
+          "texto": "Que el producto resuelva algo real y sea tan fácil de usar como hacer chipa.",
+          "texto_original": "Que el producto resuelva una necesidad real y sea increíblemente fácil y agradable de usar."
+        },
+        {
+          "id": "C",
+          "texto": "Entregarlo rápido al usuario, como ese pedido de comida que esperás con ansias.",
+          "texto_original": "Que se entregue de forma rápida y continua al usuario, sin errores en el proceso."
+        },
+        {
+          "id": "D",
+          "texto": "Que la interfaz sea atractiva, como una feria de comida con colores vibrantes.",
+          "texto_original": "Que la interfaz visual sea atractiva y funcione perfectamente en todos los dispositivos."
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Estás en tu oficina tomando un cafecito y alguien se queja de que no entiende cómo usar una funcionalidad de tu producto. ¿Qué pensás primero?",
+      "pregunta_original": "Alguien te dice que no entiende cómo usar una funcionalidad de tu producto. ¿Qué piensas primero?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "\"Voy a preguntar qué parte le resulta confusa, como cuando intentás entender cómo se hace un buen tereré.\"",
+          "texto_original": "\"Necesito entender qué parte del flujo no es intuitiva para él o ella. Voy a preguntarle más\"."
+        },
+        {
+          "id": "B",
+          "texto": "\"Debe haber un error técnico. Voy a replicar los pasos, como cuando repetís la receta de tu mama para asegurarme de que salga bien.\"",
+          "texto_original": "\"Probablemente hay un error técnico. Replicaré sus pasos para encontrar el bug en el código\"."
+        },
+        {
+          "id": "C",
+          "texto": "\"Puede ser un caso de uso no previsto, como llenar tu termo y olvidarte del hielo.\"",
+          "texto_original": "\"Es un caso de uso que no habíamos previsto. ¿Podría representar un riesgo para la seguridad?\"."
+        },
+        {
+          "id": "D",
+          "texto": "\"Debemos hacer que las instrucciones sean más claras, como un cartel en el super que indique dónde está el mbejú.\"",
+          "texto_original": "\"Debemos asegurarnos de que el diseño y las instrucciones visuales sean lo más claras posible\"."
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Estás en el inicio de un nuevo proyecto desde cero, rodeado de hojas en blanco y una computadora. ¿Cuál es el punto de partida que más te emociona?",
+      "pregunta_original": "Estás empezando un proyecto desde cero. ¿Cuál es el punto de partida más emocionante?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "La página en blanco, como un guion que espera ser llenado con historias.",
+          "texto_original": "La página en blanco: la oportunidad de definir la visión, el público y los objetivos del producto."
+        },
+        {
+          "id": "B",
+          "texto": "El taller de ideas, como cuando te juntás con amigos a jugar a 'qué pasaría si...'.",
+          "texto_original": "El taller de ideas: explorar conceptos de juego y mecánicas que podrían ser divertidas."
+        },
+        {
+          "id": "C",
+          "texto": "La entrevista con el usuario, escuchando problemas como si contaras anécdotas en una ronda de tereré.",
+          "texto_original": "La entrevista con el usuario: escuchar sus problemas para diseñar una solución que realmente le sirva."
+        },
+        {
+          "id": "D",
+          "texto": "El brief de diseño, porque ver el boceto es como cuando abrís un paquete de dulce de leche.",
+          "texto_original": "El brief de diseño: recibir los conceptos visuales para empezar a darles vida con código."
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "dimension": "creatividad_imaginacion",
+      "pregunta": "Imaginá que tenés libertad total para crear. ¿Qué preferís hacer?",
+      "pregunta_original": "Si tuvieras total libertad en un proyecto, ¿qué preferirías crear?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Un mundo interactivo con sus propias reglas, como el juego de la vida pero mejor.",
+          "texto_original": "Un mundo interactivo con sus propias reglas, personajes e historias."
+        },
+        {
+          "id": "B",
+          "texto": "Un algoritmo que aprende solo, como un loro que repite lo que le enseñás.",
+          "texto_original": "Un algoritmo que aprenda de los datos y pueda tomar decisiones inteligentes por sí mismo."
+        },
+        {
+          "id": "C",
+          "texto": "Una interfaz tan intuitiva que se sienta como un abrazo, como la mejor empanada.",
+          "texto_original": "Una interfaz tan intuitiva y bella que se sienta como una extensión natural del usuario."
+        },
+        {
+          "id": "D",
+          "texto": "Una infraestructura en la nube que sea tan flexible como un paracaídas.",
+          "texto_original": "Una infraestructura en la nube tan potente y flexible que pueda soportar cualquier idea futura."
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "dimension": "creatividad_imaginacion",
+      "pregunta": "Cuando pensás en cómo resolver problemas, ¿qué frase te define mejor?",
+      "pregunta_original": "¿Qué frase describe mejor tu forma de pensar?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "\"Siempre hay una forma más eficiente de hacer las cosas, como cuando aprendes a preparar tereré.\"",
+          "texto_original": "\"Siempre hay una manera más eficiente y automatizada de hacer las cosas\"."
+        },
+        {
+          "id": "B",
+          "texto": "\"Y si hacemos algo que nunca se hizo, como la receta de chipa con un toque de maracuyá.\"",
+          "texto_original": "\"¿Y si intentamos algo que nunca se ha hecho antes para ver qué pasa?\"."
+        },
+        {
+          "id": "C",
+          "texto": "\"¿Cómo hacemos esto más simple para el usuario, como hacer un asado a la parrilla?\"",
+          "texto_original": "\"¿Cómo podemos hacer esto más simple y claro para el usuario final?\"."
+        },
+        {
+          "id": "D",
+          "texto": "\"Debemos entender el 'por qué' primero, como escuchar la historia detrás de un buen mbejú.\"",
+          "texto_original": "\"Debemos entender el 'porqué' antes de empezar a construir el 'qué'\"."
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "dimension": "colaboracion_comunicacion",
+      "pregunta": "En un equipo, ¿qué rol te toca asumir naturalmente?",
+      "pregunta_original": "En un equipo, ¿qué rol sueles adoptar naturalmente?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "El que conecta a todos, como un amigo que sabe escuchar y hace mates para todos.",
+          "texto_original": "El que conecta a diferentes personas, asegurando que todos estén en la misma página y el flujo de trabajo sea fluido."
+        },
+        {
+          "id": "B",
+          "texto": "El que se enfoca en su tarea, como cuando uno se concentra en su parte del asado.",
+          "texto_original": "El que se enfoca en su tarea, asegurando que su parte del trabajo sea impecable y se integre bien con el resto."
+        },
+        {
+          "id": "C",
+          "texto": "El que traduce la visión en tareas, como un guía turístico explicando el camino.",
+          "texto_original": "El que traduce la visión general en tareas concretas y prioridades claras para el equipo."
+        },
+        {
+          "id": "D",
+          "texto": "El que colabora entre creativos y técnicos, como un puente entre dos mundos.",
+          "texto_original": "El que colabora estrechamente con perfiles creativos y técnicos para dar vida a una visión compartida."
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "dimension": "colaboracion_comunicacion",
+      "pregunta": "En el trabajo, ¿qué situación te genera más frustración?",
+      "pregunta_original": "¿Qué situación de trabajo te genera más frustración?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Los procesos lentos que podrían ser automatizados, como esperar en el banco.",
+          "texto_original": "Procesos manuales, repetitivos y lentos que podrían ser automatizados."
+        },
+        {
+          "id": "B",
+          "texto": "Construir algo sin saber a quién ayuda, como hacer un postre sin saber si a la gente le gusta.",
+          "texto_original": "Construir una funcionalidad sin tener claro a quién ayuda o qué problema resuelve."
+        },
+        {
+          "id": "C",
+          "texto": "Ver una interfaz que no se ve bien, como un cuadro torcido en la pared.",
+          "texto_original": "Ver una interfaz mal diseñada o que no se ve bien en un dispositivo, aunque funcione."
+        },
+        {
+          "id": "D",
+          "texto": "Un sistema inestable, como una mesa que cojea.",
+          "texto_original": "Un sistema lento o inestable porque la base no es lo suficientemente robusta."
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "dimension": "pensamiento_analitico_datos",
+      "pregunta": "Te dan acceso a una base de datos enorme, como si te dejaran entrar a un buffet libre. ¿Qué hacés primero?",
+      "pregunta_original": "Te dan acceso a una enorme base de datos. ¿Qué haces primero?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Busco patrones ocultos, como encontrar el último pedazo de torta.",
+          "texto_original": "Busco patrones, anomalías o correlaciones que puedan revelar una verdad oculta o una oportunidad."
+        },
+        {
+          "id": "B",
+          "texto": "Pienso en cómo optimizarla, como cuando organizás tu mesita de luz.",
+          "texto_original": "Pienso en cómo optimizar la estructura de la base de datos para que las consultas sean más rápidas y seguras."
+        },
+        {
+          "id": "C",
+          "texto": "Busco actividad sospechosa, como cuando ves a alguien raro en la feria.",
+          "texto_original": "Busco patrones de actividad sospechosa que puedan indicar una brecha de seguridad."
+        },
+        {
+          "id": "D",
+          "texto": "La uso para validar hipótesis, como cuando probás una nueva bebida.",
+          "texto_original": "La uso para validar hipótesis sobre qué funcionalidades son las más usadas y cuáles no."
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "dimension": "pensamiento_analitico_datos",
+      "pregunta": "Cuando lográs que algo funcione perfectamente, ¿qué te provoca más satisfacción?",
+      "pregunta_original": "¿Qué te genera más satisfacción?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Que un modelo matemático aprenda, como hacer que tu perro obedezca.",
+          "texto_original": "Lograr que un modelo matemático aprenda y prediga resultados correctamente."
+        },
+        {
+          "id": "B",
+          "texto": "Escribir un código eficiente, como preparar el mejor risotto.",
+          "texto_original": "Escribir un código que procesa información de forma extremadamente eficiente y rápida."
+        },
+        {
+          "id": "C",
+          "texto": "Monitorear gráficos y ver que todo funciona, como cuando el partido de fútbol va bien.",
+          "texto_original": "Monitorear gráficos en tiempo real y ver que todos los sistemas funcionan de manera estable."
+        },
+        {
+          "id": "D",
+          "texto": "Descubrir una debilidad antes que otros, como encontrar un lugar exclusivo en la Costanera.",
+          "texto_original": "Descubrir una debilidad en un sistema antes de que un atacante lo haga."
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "dimension": "atencion_detalle",
+      "pregunta": "Cuando terminás una tarea, ¿qué te deja más tranquilo?",
+      "pregunta_original": "Cuando terminas una tarea, ¿qué te deja más tranquilo?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Saber que cada pixel está en su lugar, como una decoración bien pensada.",
+          "texto_original": "Saber que cada pixel está en su lugar y la interfaz se ve perfecta en todos los navegadores."
+        },
+        {
+          "id": "B",
+          "texto": "Haber revisado vulnerabilidades, como cerrar la puerta con llave.",
+          "texto_original": "Haber revisado todas las posibles vulnerabilidades y sentir que el sistema es una fortaleza."
+        },
+        {
+          "id": "C",
+          "texto": "Confirmar que el código está limpio, como cuando dejás todo en orden después de trabajar.",
+          "texto_original": "Confirmar que el código no solo funciona, sino que está limpio, es eficiente y se integra sin problemas."
+        },
+        {
+          "id": "D",
+          "texto": "Ver que un flujo ahora corre automático, como un reloj de arena.",
+          "texto_original": "Ver que un flujo de trabajo complejo ahora corre de forma automática, sin errores ni fricciones."
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "dimension": "atencion_detalle",
+      "pregunta": "Un pequeño error se te escapó hasta el lanzamiento, ¿cuál te molestaría más haber pasado por alto?",
+      "pregunta_original": "Un pequeño error ha pasado desapercebido hasta el lanzamiento. ¿Cuál te molestaría más haber pasado por alto?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Un fallo de seguridad menor, como dejar la puerta entreabierta.",
+          "texto_original": "Un fallo de seguridad menor que, aunque improbable, podría ser explotado."
+        },
+        {
+          "id": "B",
+          "texto": "Un texto mal alineado, como un cuadro que se ve torcido.",
+          "texto_original": "Un texto mal alineado o un color incorrecto en un botón."
+        },
+        {
+          "id": "C",
+          "texto": "Una consulta ineficiente, como un camino que te hace dar mil vueltas.",
+          "texto_original": "Una consulta a la base de datos que es ligeramente ineficiente y podría ralentizar el sistema a gran escala."
+        },
+        {
+          "id": "D",
+          "texto": "Un paso manual que debía estar automatizado, como olvidar un ingrediente en la receta.",
+          "texto_original": "Un paso manual en el despliegue que se suponía que debía estar automatizado."
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "dimension": "vision_estrategica_negocio",
+      "pregunta": "En un debate con tus amigos sobre el futuro, ¿qué te parece más interesante?",
+      "pregunta_original": "¿Qué te parece más interesante?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Entender el mercado y la competencia, como saber qué es lo más trendy en comida.",
+          "texto_original": "Entender el mercado y la competencia para definir la dirección de un producto a largo plazo."
+        },
+        {
+          "id": "B",
+          "texto": "Diseñar una arquitectura técnica escalable, como construir una casa grande para la familia.",
+          "texto_original": "Diseñar una arquitectura técnica que no solo resuelva el problema de hoy, sino que pueda escalar masivamente en el futuro."
+        },
+        {
+          "id": "C",
+          "texto": "Investigar nuevas tecnologías, como un descubrimiento en el mundo de la música.",
+          "texto_original": "Estar en la frontera de la tecnología, investigando nuevas capacidades que podrían transformar cómo hacemos las cosas."
+        },
+        {
+          "id": "D",
+          "texto": "Crear un plan de seguridad, como un guardia que cuida un buen asado.",
+          "texto_original": "Crear un plan de defensa y seguridad que proteja los activos más importantes de la empresa."
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "dimension": "vision_estrategica_negocio",
+      "pregunta": "Cuando pensás en el futuro de la tecnología, ¿qué te genera más curiosidad?",
+      "pregunta_original": "Cuando piensas en el futuro de la tecnología, ¿qué te genera más curiosidad?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Cómo se adaptarán las empresas a la nube, como cuando todos usaron tereré en casa.",
+          "texto_original": "Cómo las empresas se adaptarán a infraestructuras 100% en la nube y descentralizadas."
+        },
+        {
+          "id": "B",
+          "texto": "El potencial de la IA, como al ver a un robot bailar cumbia.",
+          "texto_original": "El potencial de la IA para cambiar industrias enteras y crear nuevos productos."
+        },
+        {
+          "id": "C",
+          "texto": "La relación entre humanos y tecnología, como cuando usás un control remoto.",
+          "texto_original": "Cómo evolucionará la relación entre humanos y tecnología a través de nuevas interfaces (VR, AR, etc.)."
+        },
+        {
+          "id": "D",
+          "texto": "Las amenazas digitales, como un ladrón en la fiesta.",
+          "texto_original": "Cuáles serán las próximas grandes amenazas digitales y cómo nos defenderemos de ellas."
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "En un proyecto, ¿qué tipo de impacto preferís tener?",
+      "pregunta_original": "¿Qué tipo de impacto prefieres tener en un proyecto?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Ser el \"guardián\" que protege el trabajo, como cuidando el asado.",
+          "texto_original": "Ser el \"guardián\" que protege el trabajo de todos y da confianza a los usuarios."
+        },
+        {
+          "id": "B",
+          "texto": "Ser el \"director de orquesta\" desde la idea hasta el éxito, como un maestro de cerveceros.",
+          "texto_original": "Ser el \"director de orquesta\" que guía una idea desde su concepción hasta el éxito."
+        },
+        {
+          "id": "C",
+          "texto": "Ser el \"arquitecto de sueños\" que construye experiencias, como un artista de la chipa.",
+          "texto_original": "Ser el \"arquitecto de sueños\" que construye experiencias interactivas para que otros las disfruten."
+        },
+        {
+          "id": "D",
+          "texto": "Ser el \"motor\" que acelera la innovación, como un hincha en un partido.",
+          "texto_original": "Ser el \"motor\" que acelera la innovación y hace que todo el proceso sea más rápido y fiable."
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "Trabajando, ¿con qué tipo de herramientas te sentirías más a gusto?",
+      "pregunta_original": "¿Con qué tipo de herramientas te sentirías más a gusto trabajando?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Con plataformas en la nube, como tener un comedor 24/7.",
+          "texto_original": "Plataformas en la nube como AWS, Azure o Google Cloud para construir y desplegar infraestructura."
+        },
+        {
+          "id": "B",
+          "texto": "Con motores gráficos, como dibujar en la arena de la playa.",
+          "texto_original": "Motores gráficos como Unity o Unreal Engine para crear mundos virtuales."
+        },
+        {
+          "id": "C",
+          "texto": "Con herramientas de diseño, como decorar el hogar para una fiesta.",
+          "texto_original": "Herramientas de prototipado y diseño para crear experiencias de usuario."
+        },
+        {
+          "id": "D",
+          "texto": "Con lenguajes de programación, como escribir una buena historia.",
+          "texto_original": "Lenguajes de programación y bases de datos para construir la lógica interna de una aplicación."
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "Describí tu entorno de trabajo ideal.",
+      "pregunta_original": "Describe tu entorno de trabajo ideal.",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "Uno donde pueda sumergirme en datos, como un libro abierto en el campo.",
+          "texto_original": "Uno donde puedo sumergirme en datos y algoritmos, experimentando y probando hipótesis."
+        },
+        {
+          "id": "B",
+          "texto": "Un lugar dinámico, como una fiesta donde todos se tienden la mano.",
+          "texto_original": "Uno muy dinámico, hablando constantemente con usuarios, desarrolladores y stakeholders del negocio."
+        },
+        {
+          "id": "C",
+          "texto": "Donde combine código y creatividad, como un cocinero inventando platos.",
+          "texto_original": "Uno donde puedo combinar código y creatividad, viendo los resultados visuales de mi trabajo de forma inmediata."
+        },
+        {
+          "id": "D",
+          "texto": "Donde resolver problemas sea fácil, como armar un rompecabezas en familia.",
+          "texto_original": "Uno donde puedo enfocarme en resolver problemas lógicos complejos sin muchas interrupciones."
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "En tu carrera, ¿qué te atrae más?",
+      "pregunta_original": "¿Qué te atrae más?",
+      "respuestas": [
+        {
+          "id": "A",
+          "texto": "La parte visible del producto, como un desfile de moda.",
+          "texto_original": "Trabajar en la parte visible y tangible de un producto, aquello con lo que la gente interactúa directamente."
+        },
+        {
+          "id": "B",
+          "texto": "Trabajar tras bambalinas, como un chef que organiza la cocina.",
+          "texto_original": "Trabajar \"tras bambalinas\", construyendo los cimientos sólidos y la lógica que hacen que todo funcione."
+        },
+        {
+          "id": "C",
+          "texto": "La estrategia que define lo que se construye, como el director de una obra.",
+          "texto_original": "Trabajar en la estrategia y el \"porqué\" del producto, definiendo qué se debe construir y por qué."
+        },
+        {
+          "id": "D",
+          "texto": "Conceptos abstractos como modelos matemáticos, como cuando pensás en el universo.",
+          "texto_original": "Trabajar con conceptos abstractos como modelos matemáticos para crear \"inteligencia\" a partir de datos."
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-10-10T12:43:58.724751",
+  "tono_utilizado": "divertido",
+  "preguntas_generadas": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20"
+  ]
+}

@@ -1,0 +1,125 @@
+[
+    {
+        "dimension": "resolucion_problemas_logica",
+        "subdimensiones": [
+            {
+                "nombre": "resolucion_problemas",
+                "peso": 0.40
+            },
+            {
+                "nombre": "pensamiento_sistemico",
+                "peso": 0.35
+            },
+            {
+                "nombre": "pensamiento_preventivo_y_de_riesgos",
+                "peso": 0.25
+            }
+        ]
+    },
+    {
+        "dimension": "empatia_enfoque_usuario",
+        "subdimensiones": [
+            {
+                "nombre": "empatia_servicio",
+                "peso": 0.50
+            },
+            {
+                "nombre": "orientacion_al_usuario_ux",
+                "peso": 0.50
+            }
+        ]
+    },
+    {
+        "dimension": "creatividad_imaginacion",
+        "subdimensiones": [
+            {
+                "nombre": "creatividad_tecnica",
+                "peso": 0.40
+            },
+            {
+                "nombre": "capacidad_de_abstraccion",
+                "peso": 0.35
+            },
+            {
+                "nombre": "creatividad_visual",
+                "peso": 0.25
+            }
+        ]
+    },
+    {
+        "dimension": "colaboracion_comunicacion",
+        "subdimensiones": [
+            {
+                "nombre": "trabajo_en_equipo",
+                "peso": 0.40
+            },
+            {
+                "nombre": "habilidad_comunicacion",
+                "peso": 0.40
+            },
+            {
+                "nombre": "liderazgo_gestion",
+                "peso": 0.20
+            }
+        ]
+    },
+    {
+        "dimension": "Ejecución y Disciplina",
+        "subdimensiones": [
+            {
+                "nombre": "atencion_al_detalle",
+                "peso": 0.30
+            },
+            {
+                "nombre": "metodico_estructurado",
+                "peso": 0.25
+            },
+            {
+                "nombre": "ejecucion_practica",
+                "peso": 0.25
+            },
+            {
+                "nombre": "compostura_bajo_presion",
+                "peso": 0.20
+            }
+        ]
+    },
+    {
+        "dimension": "vision_estrategica_negocio",
+        "subdimensiones": [
+            {
+                "nombre": "orientacion_al_valor_e_impacto",
+                "peso": 0.35
+            },
+            {
+                "nombre": "vision_de_negocio",
+                "peso": 0.30
+            },
+            {
+                "nombre": "conciencia_de_tendencias_tecnologicas",
+                "peso": 0.20
+            },
+            {
+                "nombre": "aprendizaje_continuo",
+                "peso": 0.15
+            }
+        ]
+    },
+    {
+        "dimension": "pensamiento_analitico_datos",
+        "subdimensiones": [
+            {
+                "nombre": "habilidad_numerica_y_estadistica",
+                "peso": 0.50
+            },
+            {
+                "nombre": "pensamiento_analitico",
+                "peso": 0.35
+            },
+            {
+                "nombre": "adaptabilidad",
+                "peso": 0.15
+            }
+        ]
+    }
+]

@@ -1,0 +1,373 @@
+{
+  "contexto_cuestionario": {
+    "id_cuestionario": "perfilamiento_itti_v1",
+    "titulo": "Cuestionario de Perfilamiento en Tecnologías",
+    "descripcion": "Banco canónico de preguntas y opciones para el test vocacional de itti Academy.",
+    "generated_at": "2025-10-09T21:29:08.365027",
+    "tono_utilizado": "personal",
+    "preguntas_generadas": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20"
+    ]
+  },
+  "preguntas": {
+    "Q01": {
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Imaginemos a Nicolás, un joven de 21 años que se encuentra en la terraza de su casa en Asunción, mirando el atardecer mientras toma tereré con sus amigos. De repente, suena el teléfono: un problema complejo ha surgido en su proyecto de desarrollo de software. ¿Cuál será su primer instinto para resolverlo?",
+      "pregunta_original": "Te enfrentas a un problema complejo en un proyecto. ¿Cuál es tu primer instinto?",
+      "respuestas": {
+        "A": "Descomponerlo en partes más pequeñas y lógicas para encontrar la causa raíz.",
+        "B": "Organizar una reunión con los involucrados para entender sus perspectivas y buscar una solución juntos.",
+        "C": "Imaginar varias soluciones completamente nuevas y creativas, aunque parezcan poco convencionales.",
+        "D": "Analizar los datos disponibles para ver si revelan algún patrón o tendencia que explique el problema."
+      },
+      "respuestas_originales": {
+        "A": "Descomponerlo en partes más pequeñas y lógicas para encontrar la causa raíz.",
+        "B": "Organizar una reunión con los involucrados para entender sus perspectivas y buscar una solución juntos.",
+        "C": "Imaginar varias soluciones completamente nuevas y creativas, aunque parezcan poco convencionales.",
+        "D": "Analizar los datos disponibles para ver si revelan algún patrón o tendencia que explique el problema."
+      }
+    },
+    "Q02": {
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Evelyn, de 19 años, pasa sus tardes en un café de la Costanera, disfrutando de un mbejú mientras trabaja en su nuevo proyecto. Un día, se enfrenta a un \"puzzle\" que la intriga. ¿Qué tipo de reto disfrutaría más resolver?",
+      "pregunta_original": "¿Qué tipo de \"puzzle\" disfrutas más resolver?",
+      "respuestas": {
+        "A": "Un sistema que no funciona y debes investigar capa por capa hasta encontrar el fallo oculto.",
+        "B": "Entender por qué un producto no está siendo adoptado por los usuarios y qué necesidad real no se está cubriendo.",
+        "C": "Crear las reglas y mecánicas de un juego para que sea divertido y desafiante.",
+        "D": "Descifrar un código o encontrar una vulnerabilidad antes de que alguien más lo haga."
+      },
+      "respuestas_originales": {
+        "A": "Un sistema que no funciona y debes investigar capa por capa hasta encontrar el fallo oculto.",
+        "B": "Entender por qué un producto no está siendo adoptado por los usuarios y qué necesidad real no se está cubriendo.",
+        "C": "Crear las reglas y mecánicas de un juego para que sea divertido y desafiante.",
+        "D": "Descifrar un código o encontrar una vulnerabilidad antes de que alguien más lo haga."
+      }
+    },
+    "Q03": {
+      "dimension": "resolucion_problemas_logica",
+      "pregunta": "Juan, un apasionado de la programación, está en su habitación, rodeado de posters de sus héroes tecnológicos. Reflexiona sobre el objetivo final de un código de software bien escrito. ¿Qué piensa que es más importante?",
+      "pregunta_original": "Para ti, ¿cuál es el objetivo final de un código de software bien escrito?",
+      "respuestas": {
+        "A": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible.",
+        "B": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle.",
+        "C": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable.",
+        "D": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+      },
+      "respuestas_originales": {
+        "A": "La elegancia y la eficiencia; que resuelva un problema complejo de la forma más limpia posible.",
+        "B": "La fiabilidad; que se integre perfectamente en un sistema automatizado para que nunca falle.",
+        "C": "La interactividad; que cree una experiencia de usuario fluida y visualmente agradable.",
+        "D": "La capacidad de procesamiento; que pueda manejar y analizar grandes cantidades de datos a alta velocidad."
+      }
+    },
+    "Q04": {
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Carla, de 22 años, se encuentra en una reunión con su equipo, discutiendo el desarrollo de un nuevo producto. Se pregunta qué es lo más importante en este proceso. ¿Cuál sería su prioridad?",
+      "pregunta_original": "En el desarrollo de un nuevo producto, ¿qué es lo más importante para ti?",
+      "respuestas": {
+        "A": "Que la tecnología interna sea robusta, segura y escalable.",
+        "B": "Que el producto resuelva una necesidad real y sea increíblemente fácil y agradable de usar.",
+        "C": "Que se entregue de forma rápida y continua al usuario, sin errores en el proceso.",
+        "D": "Que la interfaz visual sea atractiva y funcione perfectamente en todos los dispositivos."
+      },
+      "respuestas_originales": {
+        "A": "Que la tecnología interna sea robusta, segura y escalable.",
+        "B": "Que el producto resuelva una necesidad real y sea increíblemente fácil y agradable de usar.",
+        "C": "Que se entregue de forma rápida y continua al usuario, sin errores en el proceso.",
+        "D": "Que la interfaz visual sea atractiva y funcione perfectamente en todos los dispositivos."
+      }
+    },
+    "Q05": {
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Lucas, un joven de 20 años, acaba de lanzar un producto innovador. Sin embargo, un usuario le dice que no entiende cómo usar una funcionalidad. ¿Qué le pasa por la cabeza en ese momento?",
+      "pregunta_original": "Alguien te dice que no entiende cómo usar una funcionalidad de tu producto. ¿Qué piensas primero?",
+      "respuestas": {
+        "A": "\"Necesito entender qué parte del flujo no es intuitiva para él o ella. Voy a preguntarle más\".",
+        "B": "\"Probablemente hay un error técnico. Replicaré sus pasos para encontrar el bug en el código\".",
+        "C": "\"Es un caso de uso que no habíamos previsto. ¿Podría representar un riesgo para la seguridad?\".",
+        "D": "\"Debemos asegurarnos de que el diseño y las instrucciones visuales sean lo más claras posible\"."
+      },
+      "respuestas_originales": {
+        "A": "\"Necesito entender qué parte del flujo no es intuitiva para él o ella. Voy a preguntarle más\".",
+        "B": "\"Probablemente hay un error técnico. Replicaré sus pasos para encontrar el bug en el código\".",
+        "C": "\"Es un caso de uso que no habíamos previsto. ¿Podría representar un riesgo para la seguridad?\".",
+        "D": "\"Debemos asegurarnos de que el diseño y las instrucciones visuales sean lo más claras posible\"."
+      }
+    },
+    "Q06": {
+      "dimension": "empatia_enfoque_usuario",
+      "pregunta": "Valeria, de 23 años, se sienta en su escritorio, lista para comenzar un nuevo proyecto. Está emocionada por el inicio. ¿Qué es lo que más le entusiasma de arrancar desde cero?",
+      "pregunta_original": "Estás empezando un proyecto desde cero. ¿Cuál es el punto de partida más emocionante?",
+      "respuestas": {
+        "A": "La página en blanco: la oportunidad de definir la visión, el público y los objetivos del producto.",
+        "B": "El taller de ideas: explorar conceptos de juego y mecánicas que podrían ser divertidas.",
+        "C": "La entrevista con el usuario: escuchar sus problemas para diseñar una solución que realmente le sirva.",
+        "D": "El brief de diseño: recibir los conceptos visuales para empezar a darles vida con código."
+      },
+      "respuestas_originales": {
+        "A": "La página en blanco: la oportunidad de definir la visión, el público y los objetivos del producto.",
+        "B": "El taller de ideas: explorar conceptos de juego y mecánicas que podrían ser divertidas.",
+        "C": "La entrevista con el usuario: escuchar sus problemas para diseñar una solución que realmente le sirva.",
+        "D": "El brief de diseño: recibir los conceptos visuales para empezar a darles vida con código."
+      }
+    },
+    "Q07": {
+      "dimension": "creatividad_imaginacion",
+      "pregunta": "Diego, un joven soñador de 18 años, se encuentra en un taller de tecnología en un centro comunitario. Con total libertad, imagina un proyecto ideal. ¿Qué le gustaría crear?",
+      "pregunta_original": "Si tuvieras total libertad en un proyecto, ¿qué preferirías crear?",
+      "respuestas": {
+        "A": "Un mundo interactivo con sus propias reglas, personajes e historias.",
+        "B": "Un algoritmo que aprenda de los datos y pueda tomar decisiones inteligentes por sí mismo.",
+        "C": "Una interfaz tan intuitiva y bella que se sienta como una extensión natural del usuario.",
+        "D": "Una infraestructura en la nube tan potente y flexible que pueda soportar cualquier idea futura."
+      },
+      "respuestas_originales": {
+        "A": "Un mundo interactivo con sus propias reglas, personajes e historias.",
+        "B": "Un algoritmo que aprenda de los datos y pueda tomar decisiones inteligentes por sí mismo.",
+        "C": "Una interfaz tan intuitiva y bella que se sienta como una extensión natural del usuario.",
+        "D": "Una infraestructura en la nube tan potente y flexible que pueda soportar cualquier idea futura."
+      }
+    },
+    "Q08": {
+      "dimension": "creatividad_imaginacion",
+      "pregunta": "Sofía, de 21 años, está sentada en su cama, rodeada de libros sobre diseño y tecnología. Reflexiona sobre su forma de pensar. ¿Cuál de estas frases la representa mejor?",
+      "pregunta_original": "¿Qué frase describe mejor tu forma de pensar?",
+      "respuestas": {
+        "A": "\"Siempre hay una manera más eficiente y automatizada de hacer las cosas\".",
+        "B": "\"¿Y si intentamos algo que nunca se ha hecho antes para ver qué pasa?\".",
+        "C": "\"¿Cómo podemos hacer esto más simple y claro para el usuario final?\".",
+        "D": "\"Debemos entender el 'porqué' antes de empezar a construir el 'qué'\"."
+      },
+      "respuestas_originales": {
+        "A": "\"Siempre hay una manera más eficiente y automatizada de hacer las cosas\".",
+        "B": "\"¿Y si intentamos algo que nunca se ha hecho antes para ver qué pasa?\".",
+        "C": "\"¿Cómo podemos hacer esto más simple y claro para el usuario final?\".",
+        "D": "\"Debemos entender el 'porqué' antes de empezar a construir el 'qué'\"."
+      }
+    },
+    "Q09": {
+      "dimension": "colaboracion_comunicacion",
+      "pregunta": "Fernando, de 25 años, trabaja en un equipo de desarrollo en una startup. Al enfrentarse a un nuevo proyecto, se da cuenta de que naturalmente asume un rol. ¿Cuál es ese rol?",
+      "pregunta_original": "En un equipo, ¿qué rol sueles adoptar naturalmente?",
+      "respuestas": {
+        "A": "El que conecta a diferentes personas, asegurando que todos estén en la misma página y el flujo de trabajo sea fluido.",
+        "B": "El que se enfoca en su tarea, asegurando que su parte del trabajo sea impecable y se integre bien con el resto.",
+        "C": "El que traduce la visión general en tareas concretas y prioridades claras para el equipo.",
+        "D": "El que colabora estrechamente con perfiles creativos y técnicos para dar vida a una visión compartida."
+      },
+      "respuestas_originales": {
+        "A": "El que conecta a diferentes personas, asegurando que todos estén en la misma página y el flujo de trabajo sea fluido.",
+        "B": "El que se enfoca en su tarea, asegurando que su parte del trabajo sea impecable y se integre bien con el resto.",
+        "C": "El que traduce la visión general en tareas concretas y prioridades claras para el equipo.",
+        "D": "El que colabora estrechamente con perfiles creativos y técnicos para dar vida a una visión compartida."
+      }
+    },
+    "Q10": {
+      "dimension": "colaboracion_comunicacion",
+      "pregunta": "Marta, de 22 años, está trabajando en un proyecto en equipo y se siente frustrada. Se pregunta cuál es la situación que más le genera esa frustración. ¿Qué le molesta más?",
+      "pregunta_original": "¿Qué situación de trabajo te genera más frustración?",
+      "respuestas": {
+        "A": "Procesos manuales, repetitivos y lentos que podrían ser automatizados.",
+        "B": "Construir una funcionalidad sin tener claro a quién ayuda o qué problema resuelve.",
+        "C": "Ver una interfaz mal diseñada o que no se ve bien en un dispositivo, aunque funcione.",
+        "D": "Un sistema lento o inestable porque la base no es lo suficientemente robusta."
+      },
+      "respuestas_originales": {
+        "A": "Procesos manuales, repetitivos y lentos que podrían ser automatizados.",
+        "B": "Construir una funcionalidad sin tener claro a quién ayuda o qué problema resuelve.",
+        "C": "Ver una interfaz mal diseñada o que no se ve bien en un dispositivo, aunque funcione.",
+        "D": "Un sistema lento o inestable porque la base no es lo suficientemente robusta."
+      }
+    },
+    "Q11": {
+      "dimension": "pensamiento_analitico_datos",
+      "pregunta": "Pablo, de 24 años, acaba de recibir acceso a una enorme base de datos en su trabajo. Se siente emocionado y curioso. ¿Cuál será su primer paso?",
+      "pregunta_original": "Te dan acceso a una enorme base de datos. ¿Qué haces primero?",
+      "respuestas": {
+        "A": "Busco patrones, anomalías o correlaciones que puedan revelar una verdad oculta o una oportunidad.",
+        "B": "Pienso en cómo optimizar la estructura de la base de datos para que las consultas sean más rápidas y seguras.",
+        "C": "Busco patrones de actividad sospechosa que puedan indicar una brecha de seguridad.",
+        "D": "La uso para validar hipótesis sobre qué funcionalidades son las más usadas y cuáles no."
+      },
+      "respuestas_originales": {
+        "A": "Busco patrones, anomalías o correlaciones que puedan revelar una verdad oculta o una oportunidad.",
+        "B": "Pienso en cómo optimizar la estructura de la base de datos para que las consultas sean más rápidas y seguras.",
+        "C": "Busco patrones de actividad sospechosa que puedan indicar una brecha de seguridad.",
+        "D": "La uso para validar hipótesis sobre qué funcionalidades son las más usadas y cuáles no."
+      }
+    },
+    "Q12": {
+      "dimension": "pensamiento_analitico_datos",
+      "pregunta": "Claudia, de 19 años, acaba de terminar un análisis de datos y se siente satisfecha. Reflexiona sobre lo que más la llena. ¿Qué le genera más satisfacción?",
+      "pregunta_original": "¿Qué te genera más satisfacción?",
+      "respuestas": {
+        "A": "Lograr que un modelo matemático aprenda y prediga resultados correctamente.",
+        "B": "Escribir un código que procesa información de forma extremadamente eficiente y rápida.",
+        "C": "Monitorear gráficos en tiempo real y ver que todos los sistemas funcionan de manera estable.",
+        "D": "Descubrir una debilidad en un sistema antes de que un atacante lo haga."
+      },
+      "respuestas_originales": {
+        "A": "Lograr que un modelo matemático aprenda y prediga resultados correctamente.",
+        "B": "Escribir un código que procesa información de forma extremadamente eficiente y rápida.",
+        "C": "Monitorear gráficos en tiempo real y ver que todos los sistemas funcionan de manera estable.",
+        "D": "Descubrir una debilidad en un sistema antes de que un atacante lo haga."
+      }
+    },
+    "Q13": {
+      "dimension": "atencion_detalle",
+      "pregunta": "Lucas, un apasionado del desarrollo web, acaba de completar una tarea importante. Se siente satisfecho, pero también reflexiona. ¿Qué le deja más tranquilo al finalizar su trabajo?",
+      "pregunta_original": "Cuando terminas una tarea, ¿qué te deja más tranquilo?",
+      "respuestas": {
+        "A": "Saber que cada pixel está en su lugar y la interfaz se ve perfecta en todos los navegadores.",
+        "B": "Haber revisado todas las posibles vulnerabilidades y sentir que el sistema es una fortaleza.",
+        "C": "Confirmar que el código no solo funciona, sino que está limpio, es eficiente y se integra sin problemas.",
+        "D": "Ver que un flujo de trabajo complejo ahora corre de forma automática, sin errores ni fricciones."
+      },
+      "respuestas_originales": {
+        "A": "Saber que cada pixel está en su lugar y la interfaz se ve perfecta en todos los navegadores.",
+        "B": "Haber revisado todas las posibles vulnerabilidades y sentir que el sistema es una fortaleza.",
+        "C": "Confirmar que el código no solo funciona, sino que está limpio, es eficiente y se integra sin problemas.",
+        "D": "Ver que un flujo de trabajo complejo ahora corre de forma automática, sin errores ni fricciones."
+      }
+    },
+    "Q14": {
+      "dimension": "atencion_detalle",
+      "pregunta": "Estefanía, de 23 años, acaba de lanzar un producto. Sin embargo, se entera de que un pequeño error pasó desapercibido. Se pregunta cuál le molestaría más haber pasado por alto. ¿Qué cree que sería lo más frustrante?",
+      "pregunta_original": "Un pequeño error ha pasado desapercebido hasta el lanzamiento. ¿Cuál te molestaría más haber pasado por alto?",
+      "respuestas": {
+        "A": "Un fallo de seguridad menor que, aunque improbable, podría ser explotado.",
+        "B": "Un texto mal alineado o un color incorrecto en un botón.",
+        "C": "Una consulta a la base de datos que es ligeramente ineficiente y podría ralentizar el sistema a gran escala.",
+        "D": "Un paso manual en el despliegue que se suponía que debía estar automatizado."
+      },
+      "respuestas_originales": {
+        "A": "Un fallo de seguridad menor que, aunque improbable, podría ser explotado.",
+        "B": "Un texto mal alineado o un color incorrecto en un botón.",
+        "C": "Una consulta a la base de datos que es ligeramente ineficiente y podría ralentizar el sistema a gran escala.",
+        "D": "Un paso manual en el despliegue que se suponía que debía estar automatizado."
+      }
+    },
+    "Q15": {
+      "dimension": "vision_estrategica_negocio",
+      "pregunta": "Gabriel, de 20 años, sueña con construir su propia empresa tecnológica. Se sienta con una libreta y reflexiona sobre lo que más le interesa. ¿Qué lo apasiona más a la hora de pensar en su futuro?",
+      "pregunta_original": "¿Qué te parece más interesante?",
+      "respuestas": {
+        "A": "Entender el mercado y la competencia para definir la dirección de un producto a largo plazo.",
+        "B": "Diseñar una arquitectura técnica que no solo resuelva el problema de hoy, sino que pueda escalar masivamente en el futuro.",
+        "C": "Estar en la frontera de la tecnología, investigando nuevas capacidades que podrían transformar cómo hacemos las cosas.",
+        "D": "Crear un plan de defensa y seguridad que proteja los activos más importantes de la empresa."
+      },
+      "respuestas_originales": {
+        "A": "Entender el mercado y la competencia para definir la dirección de un producto a largo plazo.",
+        "B": "Diseñar una arquitectura técnica que no solo resuelva el problema de hoy, sino que pueda escalar masivamente en el futuro.",
+        "C": "Estar en la frontera de la tecnología, investigando nuevas capacidades que podrían transformar cómo hacemos las cosas.",
+        "D": "Crear un plan de defensa y seguridad que proteja los activos más importantes de la empresa."
+      }
+    },
+    "Q16": {
+      "dimension": "vision_estrategica_negocio",
+      "pregunta": "María, de 21 años, se encuentra en una charla sobre el futuro de la tecnología. Reflexiona sobre lo que más le genera curiosidad. ¿Qué le intriga más sobre el futuro?",
+      "pregunta_original": "Cuando piensas en el futuro de la tecnología, ¿qué te genera más curiosidad?",
+      "respuestas": {
+        "A": "Cómo las empresas se adaptarán a infraestructuras 100% en la nube y descentralizadas.",
+        "B": "El potencial de la IA para cambiar industrias enteras y crear nuevos productos.",
+        "C": "Cómo evolucionará la relación entre humanos y tecnología a través de nuevas interfaces (VR, AR, etc.).",
+        "D": "Cuáles serán las próximas grandes amenazas digitales y cómo nos defenderemos de ellas."
+      },
+      "respuestas_originales": {
+        "A": "Cómo las empresas se adaptarán a infraestructuras 100% en la nube y descentralizadas.",
+        "B": "El potencial de la IA para cambiar industrias enteras y crear nuevos productos.",
+        "C": "Cómo evolucionará la relación entre humanos y tecnología a través de nuevas interfaces (VR, AR, etc.).",
+        "D": "Cuáles serán las próximas grandes amenazas digitales y cómo nos defenderemos de ellas."
+      }
+    },
+    "Q17": {
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "Samuel, de 19 años, se encuentra en un grupo de trabajo en su universidad. Reflexiona sobre el impacto que quiere tener en el proyecto. ¿Qué papel le gustaría asumir?",
+      "pregunta_original": "¿Qué tipo de impacto prefieres tener en un proyecto?",
+      "respuestas": {
+        "A": "Ser el \"guardián\" que protege el trabajo de todos y da confianza a los usuarios.",
+        "B": "Ser el \"director de orquesta\" que guía una idea desde su concepción hasta el éxito.",
+        "C": "Ser el \"arquitecto de sueños\" que construye experiencias interactivas para que otros las disfruten.",
+        "D": "Ser el \"motor\" que acelera la innovación y hace que todo el proceso sea más rápido y fiable."
+      },
+      "respuestas_originales": {
+        "A": "Ser el \"guardián\" que protege el trabajo de todos y da confianza a los usuarios.",
+        "B": "Ser el \"director de orquesta\" que guía una idea desde su concepción hasta el éxito.",
+        "C": "Ser el \"arquitecto de sueños\" que construye experiencias interactivas para que otros las disfruten.",
+        "D": "Ser el \"motor\" que acelera la innovación y hace que todo el proceso sea más rápido y fiable."
+      }
+    },
+    "Q18": {
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "Valentina, de 22 años, está en una charla sobre herramientas tecnológicas. Se siente entusiasmada y ansía saber con qué herramientas prefiere trabajar. ¿Qué le gustaría usar en su día a día?",
+      "pregunta_original": "¿Con qué tipo de herramientas te sentirías más a gusto trabajando?",
+      "respuestas": {
+        "A": "Plataformas en la nube como AWS, Azure o Google Cloud para construir y desplegar infraestructura.",
+        "B": "Motores gráficos como Unity o Unreal Engine para crear mundos virtuales.",
+        "C": "Herramientas de prototipado y diseño para crear experiencias de usuario.",
+        "D": "Lenguajes de programación y bases de datos para construir la lógica interna de una aplicación."
+      },
+      "respuestas_originales": {
+        "A": "Plataformas en la nube como AWS, Azure o Google Cloud para construir y desplegar infraestructura.",
+        "B": "Motores gráficos como Unity o Unreal Engine para crear mundos virtuales.",
+        "C": "Herramientas de prototipado y diseño para crear experiencias de usuario.",
+        "D": "Lenguajes de programación y bases de datos para construir la lógica interna de una aplicación."
+      }
+    },
+    "Q19": {
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "Andrés, de 20 años, sueña con su entorno de trabajo ideal mientras toma tereré con sus amigos. Se pregunta qué tipo de ambiente lo inspiraría más. ¿Cómo se imagina su lugar de trabajo perfecto?",
+      "pregunta_original": "Describe tu entorno de trabajo ideal.",
+      "respuestas": {
+        "A": "Uno donde puedo sumergirme en datos y algoritmos, experimentando y probando hipótesis.",
+        "B": "Uno muy dinámico, hablando constantemente con usuarios, desarrolladores y stakeholders del negocio.",
+        "C": "Uno donde puedo combinar código y creatividad, viendo los resultados visuales de mi trabajo de forma inmediata.",
+        "D": "Uno donde puedo enfocarme en resolver problemas lógicos complejos sin muchas interrupciones."
+      },
+      "respuestas_originales": {
+        "A": "Uno donde puedo sumergirme en datos y algoritmos, experimentando y probando hipótesis.",
+        "B": "Uno muy dinámico, hablando constantemente con usuarios, desarrolladores y stakeholders del negocio.",
+        "C": "Uno donde puedo combinar código y creatividad, viendo los resultados visuales de mi trabajo de forma inmediata.",
+        "D": "Uno donde puedo enfocarme en resolver problemas lógicos complejos sin muchas interrupciones."
+      }
+    },
+    "Q20": {
+      "dimension": "motivaciones_preferencias",
+      "pregunta": "Rocío, de 24 años, está en un taller sobre desarrollo de software. Reflexiona sobre lo que más le atrae de su trabajo. ¿Qué le interesa más?",
+      "pregunta_original": "¿Qué te atrae más?",
+      "respuestas": {
+        "A": "Trabajar en la parte visible y tangible de un producto, aquello con lo que la gente interactúa directamente.",
+        "B": "Trabajar \"tras bambalinas\", construyendo los cimientos sólidos y la lógica que hacen que todo funcione.",
+        "C": "Trabajar en la estrategia y el \"porqué\" del producto, definiendo qué se debe construir y por qué.",
+        "D": "Trabajar con conceptos abstractos como modelos matemáticos para crear \"inteligencia\" a partir de datos."
+      },
+      "respuestas_originales": {
+        "A": "Trabajar en la parte visible y tangible de un producto, aquello con lo que la gente interactúa directamente.",
+        "B": "Trabajar \"tras bambalinas\", construyendo los cimientos sólidos y la lógica que hacen que todo funcione.",
+        "C": "Trabajar en la estrategia y el \"porqué\" del producto, definiendo qué se debe construir y por qué.",
+        "D": "Trabajar con conceptos abstractos como modelos matemáticos para crear \"inteligencia\" a partir de datos."
+      }
+    }
+  }
+}
